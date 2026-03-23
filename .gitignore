@@ -1,0 +1,30 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+backup/
+Docs/
+curl.docx
+server_1_30_am_slow version.py
+server_fast_but_inconsistent.py
+earnings_call_audio/
+
+# Generated storage artifacts
+storage/*
+!storage/transcripts/
+!storage/excerpts/
+
+# Keep only the selected transcript samples
+storage/transcripts/*
+!storage/transcripts/tx_85154583d811.json
+!storage/transcripts/seg_8b6418502ca0.segments.json
+
+# Keep all excerpt samples
+!storage/excerpts/*
+
+# Exclude regenerated/runtime-only directories
+storage/audio/
+storage/logs/
+storage/reports/
+storage/sessions/
+storage/uploads/

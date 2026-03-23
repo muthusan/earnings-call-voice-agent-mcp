@@ -1,0 +1,3238 @@
+{
+  "transcript_id": "tx_85154583d811",
+  "audio_id": "audio_926994dcc9de",
+  "diarize_requested": true,
+  "language": "en",
+  "duration": 4050.0123125,
+  "segments": [
+    {
+      "start": 302.9,
+      "end": 308.74,
+      "speaker_id": "unknown",
+      "text": "Good afternoon, everyone, and welcome to Tesla's fourth quarter 2025 Q&A webcast."
+    },
+    {
+      "start": 308.74,
+      "end": 314.02,
+      "speaker_id": "unknown",
+      "text": "My name is Travis Axrod, head of investor relations, and I'm joined today by Elon Musk,"
+    },
+    {
+      "start": 314.02,
+      "end": 320.1,
+      "speaker_id": "unknown",
+      "text": "Vibhav Dineja, and a number of other executives. Our Q4 results were announced at about 3 p.m."
+    },
+    {
+      "start": 320.1,
+      "end": 325.46,
+      "speaker_id": "unknown",
+      "text": "central time in the Update Deck we published at the same link as his webcast. During this"
+    },
+    {
+      "start": 325.46,
+      "end": 329.7,
+      "speaker_id": "unknown",
+      "text": "call, we will discuss our business outlook and make forward-looking statements. These"
+    },
+    {
+      "start": 329.7,
+      "end": 335.7,
+      "speaker_id": "unknown",
+      "text": "comments are based on our predictions and expectations as of today. Actual events or results could"
+    },
+    {
+      "start": 335.7,
+      "end": 340.42,
+      "speaker_id": "unknown",
+      "text": "differ materially due to a number of risks and uncertainties, including those mentioned in our"
+    },
+    {
+      "start": 340.42,
+      "end": 345.78,
+      "speaker_id": "unknown",
+      "text": "most recent filings with the SEC. During the question and answer portion of today's call,"
+    },
+    {
+      "start": 345.78,
+      "end": 350.82,
+      "speaker_id": "unknown",
+      "text": "please limit yourself to one question and one follow-up. Please use the raise hand button"
+    },
+    {
+      "start": 350.82,
+      "end": 356.34,
+      "speaker_id": "unknown",
+      "text": "to join the question queue. Before we jump into Q&A, Elon has some opening remarks."
+    },
+    {
+      "start": 356.34,
+      "end": 363.06,
+      "speaker_id": "unknown",
+      "text": "Elon? Thanks, Travis. We've updated the Tesla mission to Amazing Abundance,"
+    },
+    {
+      "start": 363.78,
+      "end": 371.94,
+      "speaker_id": "unknown",
+      "text": "and this is intended to send a message of optimism about the future. We're most likely headed to"
+    },
+    {
+      "start": 371.94,
+      "end": 383.54,
+      "speaker_id": "unknown",
+      "text": "an exciting, amazing era of abundance. I think with the continue growth of AI and robotics,"
+    },
+    {
+      "start": 384.1,
+      "end": 390.34,
+      "speaker_id": "unknown",
+      "text": "I think we're headed to a future of universal high income. Not universal basic income, but universal"
+    },
+    {
+      "start": 390.34,
+      "end": 398.1,
+      "speaker_id": "unknown",
+      "text": "high income. There's going to be a lot of change along the way, but that is what I see as the"
+    },
+    {
+      "start": 398.1,
+      "end": 407.38,
+      "speaker_id": "unknown",
+      "text": "most likely outcome. It makes sense to update Tesla's mission to reflect that goal."
+    },
+    {
+      "start": 407.78,
+      "end": 415.06,
+      "speaker_id": "unknown",
+      "text": "Obviously along that way, we're going to keep improving safety, driving down the cost of goods,"
+    },
+    {
+      "start": 416.82,
+      "end": 422.74,
+      "speaker_id": "unknown",
+      "text": "and getting people access to anything they need without compromise, and still making sure that"
+    },
+    {
+      "start": 422.74,
+      "end": 427.62,
+      "speaker_id": "unknown",
+      "text": "the environment is great, nature is great, and people can have whatever they want, which seems"
+    },
+    {
+      "start": 427.62,
+      "end": 433.62,
+      "speaker_id": "unknown",
+      "text": "like probably the best future. I'm open to other ideas, but that sounds like"
+    },
+    {
+      "start": 434.58,
+      "end": 438.82,
+      "speaker_id": "unknown",
+      "text": "if you could say what is the best future you could possibly imagine, I guess it would be that"
+    },
+    {
+      "start": 438.82,
+      "end": 446.02,
+      "speaker_id": "unknown",
+      "text": "everyone can have whatever they want, including amazing medical care, but we still keep the"
+    },
+    {
+      "start": 446.02,
+      "end": 454.74,
+      "speaker_id": "unknown",
+      "text": "beauty of nature and an earth. I think that's probably the best outcome. We're seeing obviously"
+    },
+    {
+      "start": 454.74,
+      "end": 462.74,
+      "speaker_id": "unknown",
+      "text": "the first steps along that way this year for Tesla, first major steps as we increase vehicle"
+    },
+    {
+      "start": 462.82,
+      "end": 471.3,
+      "speaker_id": "unknown",
+      "text": "autonomy and begin to produce optimist robots at scale. We're making very, very big investments,"
+    },
+    {
+      "start": 471.3,
+      "end": 477.54,
+      "speaker_id": "unknown",
+      "text": "so this is going to be a very big capex year as Bible will get into. That is deliberate,"
+    },
+    {
+      "start": 477.54,
+      "end": 484.1,
+      "speaker_id": "unknown",
+      "text": "because we're making big investments for an epic future. I think all these investments"
+    },
+    {
+      "start": 484.1,
+      "end": 488.34,
+      "speaker_id": "unknown",
+      "text": "make a lot of sense. We'll continue to make sure that when we do spend capital,"
+    },
+    {
+      "start": 488.42,
+      "end": 497.7,
+      "speaker_id": "unknown",
+      "text": "to spend very efficiently, but it's a lot of things. Major investments in batteries and the"
+    },
+    {
+      "start": 497.7,
+      "end": 507.62,
+      "speaker_id": "unknown",
+      "text": "entire supply chain of batteries. We're also going to be significant manufacturers of solar cells"
+    },
+    {
+      "start": 508.74,
+      "end": 517.78,
+      "speaker_id": "unknown",
+      "text": "and we're making massive investments in AI chips. I think these all make a ton of strategic"
+    },
+    {
+      "start": 517.78,
+      "end": 536.32,
+      "speaker_id": "unknown",
+      "text": "sense. Then I guess I have one, it's not exactly bad news, but it's time to basically"
+    },
+    {
+      "start": 536.88,
+      "end": 544.0,
+      "speaker_id": "unknown",
+      "text": "bring the Model S and X programs to an end with an honorable discharge,"
+    },
+    {
+      "start": 544.8,
+      "end": 553.44,
+      "speaker_id": "unknown",
+      "text": "because we're really moving into a future that is based on autonomy. If you're interested in buying"
+    },
+    {
+      "start": 553.44,
+      "end": 559.36,
+      "speaker_id": "unknown",
+      "text": "a Model S and X, now would be the time to order it, because we expect to wind down S and X production"
+    },
+    {
+      "start": 560.88,
+      "end": 565.68,
+      "speaker_id": "unknown",
+      "text": "next quarter and basically stop production of Model S and X next quarter."
+    },
+    {
+      "start": 568.08,
+      "end": 572.32,
+      "speaker_id": "unknown",
+      "text": "We'll obviously continue to support the Model S and X programs for as long as people have"
+    },
+    {
+      "start": 572.32,
+      "end": 579.52,
+      "speaker_id": "unknown",
+      "text": "the vehicles, but we're going to take the Model S and X production space in our Fremont factory"
+    },
+    {
+      "start": 579.52,
+      "end": 588.64,
+      "speaker_id": "unknown",
+      "text": "and convert that into an Optimus factory with a long-term goal of having a million units a year"
+    },
+    {
+      "start": 589.76,
+      "end": 599.2,
+      "speaker_id": "unknown",
+      "text": "of Optimus robots in the current SX space in Fremont. That is slightly sad,"
+    },
+    {
+      "start": 602.64,
+      "end": 611.12,
+      "speaker_id": "unknown",
+      "text": "but it is time to bring the SX programs to an end and shift really, it's part of our"
+    },
+    {
+      "start": 611.12,
+      "end": 620.56,
+      "speaker_id": "unknown",
+      "text": "overall shift to an autonomous future. As my profile picture on X said for a few months there,"
+    },
+    {
+      "start": 620.64,
+      "end": 621.68,
+      "speaker_id": "unknown",
+      "text": "the future is autonomous."
+    },
+    {
+      "start": 627.62,
+      "end": 631.14,
+      "speaker_id": "unknown",
+      "text": "So let's say with respect to full-soft driving and robo-taxi,"
+    },
+    {
+      "start": 633.14,
+      "end": 637.62,
+      "speaker_id": "unknown",
+      "text": "people are obviously falling with very close tension, the progress of FSC,"
+    },
+    {
+      "start": 638.26,
+      "end": 642.5,
+      "speaker_id": "unknown",
+      "text": "and you can experience it for yourself. If you've got a Tesla, you can notice with"
+    },
+    {
+      "start": 643.38,
+      "end": 647.86,
+      "speaker_id": "unknown",
+      "text": "every software update, the car gets better and better at autonomy."
+    },
+    {
+      "start": 654.74,
+      "end": 661.06,
+      "speaker_id": "unknown",
+      "text": "We're able to do our first rides with no safety monitor in the car in Austin."
+    },
+    {
+      "start": 661.62,
+      "end": 668.02,
+      "speaker_id": "unknown",
+      "text": "These are paid rides, so these are just randomly selected paid rides with no safety monitor."
+    },
+    {
+      "start": 673.46,
+      "end": 679.06,
+      "speaker_id": "unknown",
+      "text": "I think maybe yesterday or so we actually don't even have a chase car or anything like that,"
+    },
+    {
+      "start": 679.06,
+      "end": 686.26,
+      "speaker_id": "unknown",
+      "text": "so these are just cars with no people in them and no one's following the car in Austin."
+    },
+    {
+      "start": 687.94,
+      "end": 694.58,
+      "speaker_id": "unknown",
+      "text": "We obviously are being very cautious about this because we want to have no injuries or serious"
+    },
+    {
+      "start": 694.58,
+      "end": 700.42,
+      "speaker_id": "unknown",
+      "text": "accidents along the way, so I think it makes sense to be very cautious, but you'll see the"
+    },
+    {
+      "start": 700.5,
+      "end": 706.02,
+      "speaker_id": "unknown",
+      "text": "amount of autonomy increase dramatically, I think, every month, essentially."
+    },
+    {
+      "start": 711.62,
+      "end": 715.06,
+      "speaker_id": "unknown",
+      "text": "Then there will also be an opportunity, something we've talked about for a long time,"
+    },
+    {
+      "start": 715.06,
+      "end": 722.9,
+      "speaker_id": "unknown",
+      "text": "for existing owners of Tesla to add or subtract their cars to the fleet,"
+    },
+    {
+      "start": 723.62,
+      "end": 731.22,
+      "speaker_id": "unknown",
+      "text": "kind of like how Airbnb works, where you can add or subtract your house to the Airbnb inventory."
+    },
+    {
+      "start": 734.34,
+      "end": 740.9,
+      "speaker_id": "unknown",
+      "text": "I think probably the value of the Tesla, the sort of partial people adding or subtracting"
+    },
+    {
+      "start": 740.9,
+      "end": 747.38,
+      "speaker_id": "unknown",
+      "text": "their cars to the Tesla autonomous fleet is probably a little underweighted by a lot of"
+    },
+    {
+      "start": 747.38,
+      "end": 751.46,
+      "speaker_id": "unknown",
+      "text": "people because we've got millions of cars with AI4 that can do this."
+    },
+    {
+      "start": 752.9,
+      "end": 763.7,
+      "speaker_id": "unknown",
+      "text": "So I think it will provide an opportunity for a lot of customers to"
+    },
+    {
+      "start": 765.86,
+      "end": 771.3,
+      "speaker_id": "unknown",
+      "text": "earn more by lending their car to the fleet than their lease cost to Tesla,"
+    },
+    {
+      "start": 773.62,
+      "end": 780.66,
+      "speaker_id": "unknown",
+      "text": "which is kind of like you get in that scenario, you basically get paid to own a Tesla."
+    },
+    {
+      "start": 780.66,
+      "end": 789.62,
+      "speaker_id": "unknown",
+      "text": "It's quite a good scenario and we expect to have fully autonomous vehicles in"
+    },
+    {
+      "start": 794.34,
+      "end": 800.9,
+      "speaker_id": "unknown",
+      "text": "probably, I don't know, somewhere between a quarter and half of the United States by the end of the"
+    },
+    {
+      "start": 800.9,
+      "end": 807.38,
+      "speaker_id": "unknown",
+      "text": "year, pending regulatory approval. A big factor would be if there's some kind of"
+    },
+    {
+      "start": 807.38,
+      "end": 813.86,
+      "speaker_id": "unknown",
+      "text": "federal preemption for autonomous vehicles. In the absence of that, you kind of have to go on a"
+    },
+    {
+      "start": 813.86,
+      "end": 820.5,
+      "speaker_id": "unknown",
+      "text": "city by city or state by state basis. But nonetheless, even if it is city by city, state by"
+    },
+    {
+      "start": 820.5,
+      "end": 829.94,
+      "speaker_id": "unknown",
+      "text": "state, we expect to be in, I don't know, dozens of major cities by the end of the year."
+    },
+    {
+      "start": 830.26,
+      "end": 841.94,
+      "speaker_id": "unknown",
+      "text": "With respect to energy, the Tesla energy team has done incredible work and the growth rate on that"
+    },
+    {
+      "start": 841.94,
+      "end": 849.94,
+      "speaker_id": "unknown",
+      "text": "is continuing to be very strong. And we're building more manufacturing capacity and expect"
+    },
+    {
+      "start": 849.94,
+      "end": 856.02,
+      "speaker_id": "unknown",
+      "text": "that, yeah, and energy will have very high growth for really as far into the future as we"
+    },
+    {
+      "start": 856.02,
+      "end": 865.22,
+      "speaker_id": "unknown",
+      "text": "can imagine. The solar opportunity is underestimated. We think the best way to add"
+    },
+    {
+      "start": 865.22,
+      "end": 871.78,
+      "speaker_id": "unknown",
+      "text": "significant capability to the grid is or known to the grid, let's say it's powering AI data centers,"
+    },
+    {
+      "start": 871.78,
+      "end": 880.66,
+      "speaker_id": "unknown",
+      "text": "is solar and batteries on earth and solar in space. So that's why we're going to work towards"
+    },
+    {
+      "start": 881.54,
+      "end": 885.14,
+      "speaker_id": "unknown",
+      "text": "getting 100 gigawatts a year of solar cell production"
+    },
+    {
+      "start": 887.86,
+      "end": 893.14,
+      "speaker_id": "unknown",
+      "text": "integrating across the entire supply chain from raw materials all the way to finished solar panels."
+    },
+    {
+      "start": 897.7,
+      "end": 905.54,
+      "speaker_id": "unknown",
+      "text": "Maybe a bit more about Optimus. We'll probably unveil Optimus 3 in a few months."
+    },
+    {
+      "start": 906.5,
+      "end": 916.1,
+      "speaker_id": "unknown",
+      "text": "And I think it's going to be quite surprising to people. It's an incredibly capable robot."
+    },
+    {
+      "start": 917.38,
+      "end": 920.5,
+      "speaker_id": "unknown",
+      "text": "And as I mentioned, we are replacing the SX line"
+    },
+    {
+      "start": 921.14,
+      "end": 930.66,
+      "speaker_id": "unknown",
+      "text": "in Fremont with a million unit per year line of Optimus. Now because it is a completely new"
+    },
+    {
+      "start": 930.66,
+      "end": 941.78,
+      "speaker_id": "unknown",
+      "text": "supply chain, there's really nothing from the existing supply chains that exist in Optimus."
+    },
+    {
+      "start": 941.78,
+      "end": 950.93,
+      "speaker_id": "unknown",
+      "text": "Everything is designed from physics first principles. So that means the normal S curve"
+    },
+    {
+      "start": 950.93,
+      "end": 957.65,
+      "speaker_id": "unknown",
+      "text": "of manufacturing ramp will be longer for Optimus than it is for products that have"
+    },
+    {
+      "start": 958.45,
+      "end": 961.97,
+      "speaker_id": "unknown",
+      "text": "at least some portion of an existing supply chain. Like when everything's new,"
+    },
+    {
+      "start": 962.93,
+      "end": 970.13,
+      "speaker_id": "unknown",
+      "text": "the production rate will be proportionate to the least lucky, least confident part"
+    },
+    {
+      "start": 970.13,
+      "end": 975.49,
+      "speaker_id": "unknown",
+      "text": "of the entire supply chain. And if there's 10,000 things that need to go right, it only"
+    },
+    {
+      "start": 975.49,
+      "end": 982.21,
+      "speaker_id": "unknown",
+      "text": "takes one to be slowed to lag that. So it will be sort of a stretched out S curve,"
+    },
+    {
+      "start": 983.09,
+      "end": 990.05,
+      "speaker_id": "unknown",
+      "text": "but I'm confident that we'll get to a million units a year in Fremont of Optimus 3."
+    },
+    {
+      "start": 990.77,
+      "end": 997.28,
+      "speaker_id": "unknown",
+      "text": "And this Optimus 3 really will be a general purpose robot that can"
+    },
+    {
+      "start": 998.88,
+      "end": 1002.8,
+      "speaker_id": "unknown",
+      "text": "learn by observing human behavior so you can demonstrate a task or"
+    },
+    {
+      "start": 1002.8,
+      "end": 1008.88,
+      "speaker_id": "unknown",
+      "text": "literally verbally describe a task or show it a task, even show it a video,"
+    },
+    {
+      "start": 1008.88,
+      "end": 1013.44,
+      "speaker_id": "unknown",
+      "text": "and it will be able to do that task. So it's going to be a very capable robot."
+    },
+    {
+      "start": 1014.16,
+      "end": 1024.0,
+      "speaker_id": "unknown",
+      "text": "I think long term Optimus will have a very significant impact on the US GDP,"
+    },
+    {
+      "start": 1024.0,
+      "end": 1033.01,
+      "speaker_id": "unknown",
+      "text": "like it will actually move the needle on US GDP significantly. So in conclusion,"
+    },
+    {
+      "start": 1035.89,
+      "end": 1039.73,
+      "speaker_id": "unknown",
+      "text": "there's still obviously many who doubt our ambitions for creating amazing abundance,"
+    },
+    {
+      "start": 1039.73,
+      "end": 1045.97,
+      "speaker_id": "unknown",
+      "text": "but we're confident it can be done and that we're making the right moves"
+    },
+    {
+      "start": 1045.97,
+      "end": 1052.85,
+      "speaker_id": "unknown",
+      "text": "technologically to ensure that it does. And Tesla's obviously never been a company to shy away"
+    },
+    {
+      "start": 1052.85,
+      "end": 1059.81,
+      "speaker_id": "unknown",
+      "text": "from solving some of the hardest problems. I think that's kind of how you build value"
+    },
+    {
+      "start": 1059.81,
+      "end": 1064.29,
+      "speaker_id": "unknown",
+      "text": "in a company is you solve hard problems. So I don't know how you create value by solving"
+    },
+    {
+      "start": 1064.29,
+      "end": 1071.01,
+      "speaker_id": "unknown",
+      "text": "easy problems. So there's a lot of hard problems that the Tesla team is going to solve,"
+    },
+    {
+      "start": 1071.01,
+      "end": 1078.37,
+      "speaker_id": "unknown",
+      "text": "but it's an incredibly talented, hardworking team. And I'd like to thank actually everyone at Tesla"
+    },
+    {
+      "start": 1078.37,
+      "end": 1084.05,
+      "speaker_id": "unknown",
+      "text": "for their incredible hard work. And it's an honor to work with such a talented group."
+    },
+    {
+      "start": 1084.61,
+      "end": 1088.13,
+      "speaker_id": "unknown",
+      "text": "So thank you to everyone who is supporting this mission. The future is more exciting"
+    },
+    {
+      "start": 1088.13,
+      "end": 1095.07,
+      "speaker_id": "unknown",
+      "text": "than you can imagine. Fantastic. Thank you so much, Elon. And next we have some remarks"
+    },
+    {
+      "start": 1095.07,
+      "end": 1103.87,
+      "speaker_id": "unknown",
+      "text": "from Febov. Go ahead. Thanks Travis. So Q425 was an interesting quarter in a couple of respects."
+    },
+    {
+      "start": 1104.51,
+      "end": 1110.99,
+      "speaker_id": "unknown",
+      "text": "On the autos front, while in Q3 we saw a surge in US demand before the IRA consumer credit cliff,"
+    },
+    {
+      "start": 1111.71,
+      "end": 1117.63,
+      "speaker_id": "unknown",
+      "text": "pulling in some demand from Q4. In other parts of the world, we saw increased in demand,"
+    },
+    {
+      "start": 1117.63,
+      "end": 1122.91,
+      "speaker_id": "unknown",
+      "text": "leading to record deliveries in smaller countries like Malaysia, Norway, Poland,"
+    },
+    {
+      "start": 1122.91,
+      "end": 1127.55,
+      "speaker_id": "unknown",
+      "text": "Saudi Arabia and Taiwan, while continued strength in the rest of APEC and AMIA."
+    },
+    {
+      "start": 1128.11,
+      "end": 1134.27,
+      "speaker_id": "unknown",
+      "text": "We therefore ended 2025 with a bigger backlog than in recent years. Note that none of these"
+    },
+    {
+      "start": 1134.27,
+      "end": 1141.15,
+      "speaker_id": "unknown",
+      "text": "countries have the latest version of FSD supervised available yet. On the storage front, we had"
+    },
+    {
+      "start": 1141.15,
+      "end": 1147.47,
+      "speaker_id": "unknown",
+      "text": "yet another record in terms of deployments. I would like to thank our customers and Tesla"
+    },
+    {
+      "start": 1147.47,
+      "end": 1156.35,
+      "speaker_id": "unknown",
+      "text": "in continuing this momentum. On the automotive margins, excluding credits improved sequentially"
+    },
+    {
+      "start": 1156.35,
+      "end": 1165.47,
+      "speaker_id": "unknown",
+      "text": "from 15.4 to 17.9%. Automotive gross profit was flat sequentially despite 16% lower deliveries"
+    },
+    {
+      "start": 1166.11,
+      "end": 1173.15,
+      "speaker_id": "unknown",
+      "text": "primarily due to regional mix as we had proportionately more deliveries in APEC and AMIA."
+    },
+    {
+      "start": 1174.11,
+      "end": 1179.07,
+      "speaker_id": "unknown",
+      "text": "As we look to 2026, with the progress that has been made with autonomy,"
+    },
+    {
+      "start": 1179.07,
+      "end": 1184.83,
+      "speaker_id": "unknown",
+      "text": "our focus is on ramping production at all our factories. Our biggest constraint globally continues"
+    },
+    {
+      "start": 1184.83,
+      "end": 1189.79,
+      "speaker_id": "unknown",
+      "text": "to be on the battery pack front. While our teams have been creative in trying to resolve"
+    },
+    {
+      "start": 1189.79,
+      "end": 1195.87,
+      "speaker_id": "unknown",
+      "text": "the situation by now putting 4680 cells in non-structural packs, we continue to iterate"
+    },
+    {
+      "start": 1195.95,
+      "end": 1202.91,
+      "speaker_id": "unknown",
+      "text": "improving things from here on. FSD adoption continued to improve in the quarter reaching"
+    },
+    {
+      "start": 1202.91,
+      "end": 1210.27,
+      "speaker_id": "unknown",
+      "text": "nearly 1.1 million paid customers globally. Of these, nearly 70% were upfront purchases."
+    },
+    {
+      "start": 1210.99,
+      "end": 1216.59,
+      "speaker_id": "unknown",
+      "text": "It is important to note that beginning this quarter, we are transitioning fully to a"
+    },
+    {
+      "start": 1216.59,
+      "end": 1223.23,
+      "speaker_id": "unknown",
+      "text": "subscription-based model for FSD. Therefore, net additions to this figure will primarily be"
+    },
+    {
+      "start": 1223.23,
+      "end": 1227.87,
+      "speaker_id": "unknown",
+      "text": "via subscription model and in the short term, will impact automotive margins."
+    },
+    {
+      "start": 1230.14,
+      "end": 1237.9,
+      "speaker_id": "unknown",
+      "text": "On the energy front, we achieved yet another record in terms of gross profit for the quarter"
+    },
+    {
+      "start": 1237.9,
+      "end": 1244.78,
+      "speaker_id": "unknown",
+      "text": "and ended the year with nearly 12.8 billion in revenue, a 26.6% year-over-year growth."
+    },
+    {
+      "start": 1245.5,
+      "end": 1250.22,
+      "speaker_id": "unknown",
+      "text": "This was the result of higher deployments in all regions and continued strength and demand"
+    },
+    {
+      "start": 1250.22,
+      "end": 1257.82,
+      "speaker_id": "unknown",
+      "text": "for both Megapack and Powerwall. As we look at 2026, our backlog remains strong, well diversified"
+    },
+    {
+      "start": 1257.82,
+      "end": 1263.66,
+      "speaker_id": "unknown",
+      "text": "globally, and we expect increasing deployments with the launch of Megapack 3 and Megablock."
+    },
+    {
+      "start": 1264.7,
+      "end": 1269.5,
+      "speaker_id": "unknown",
+      "text": "However, we expect margin compression from the increased low-cost competition"
+    },
+    {
+      "start": 1270.14,
+      "end": 1273.98,
+      "speaker_id": "unknown",
+      "text": "impacts to market from policy uncertainty and the cost of tariffs."
+    },
+    {
+      "start": 1274.86,
+      "end": 1282.46,
+      "speaker_id": "unknown",
+      "text": "Services and others margin declined from 10.5% to 8.8% primarily from higher employee-related"
+    },
+    {
+      "start": 1282.46,
+      "end": 1288.22,
+      "speaker_id": "unknown",
+      "text": "costs for service centers as we start preparing for the ramp in activity from the growth in the"
+    },
+    {
+      "start": 1288.22,
+      "end": 1296.22,
+      "speaker_id": "unknown",
+      "text": "fleet size. We did see an improvement in margin from our supercharging business,"
+    },
+    {
+      "start": 1296.22,
+      "end": 1301.18,
+      "speaker_id": "unknown",
+      "text": "which is included within services and other. Additionally, note that our robot-axi business"
+    },
+    {
+      "start": 1301.34,
+      "end": 1308.86,
+      "speaker_id": "unknown",
+      "text": "related costs while not material are also included within this. Given that we are still in the early"
+    },
+    {
+      "start": 1308.86,
+      "end": 1314.62,
+      "speaker_id": "unknown",
+      "text": "phase of our fleet deployment and are still doing a lot of validation testing, the revenue and cost"
+    },
+    {
+      "start": 1314.62,
+      "end": 1322.96,
+      "speaker_id": "unknown",
+      "text": "per mile metrics are not meaningful to discuss at the moment. Then on total gross margin front,"
+    },
+    {
+      "start": 1322.96,
+      "end": 1328.32,
+      "speaker_id": "unknown",
+      "text": "we ended the quarter with over 20.1%, something which we haven't achieved for"
+    },
+    {
+      "start": 1328.32,
+      "end": 1334.24,
+      "speaker_id": "unknown",
+      "text": "over the last two years. This improvement came despite the impact of lower fixed-cost absorption"
+    },
+    {
+      "start": 1334.24,
+      "end": 1342.32,
+      "speaker_id": "unknown",
+      "text": "and the impact of tariffs, which were in excess of 500 million in Q4. Operating expenses increased"
+    },
+    {
+      "start": 1342.32,
+      "end": 1349.76,
+      "speaker_id": "unknown",
+      "text": "sequentially primarily from increased stock-based compensation for employees and as we started"
+    },
+    {
+      "start": 1349.76,
+      "end": 1356.8,
+      "speaker_id": "unknown",
+      "text": "recording charges for one operational milestone under our 2025 CA Performance Award that was"
+    },
+    {
+      "start": 1356.8,
+      "end": 1362.88,
+      "speaker_id": "unknown",
+      "text": "deemed to be probable over the water. Additionally, our spend on AI-related initiatives and new"
+    },
+    {
+      "start": 1362.88,
+      "end": 1371.44,
+      "speaker_id": "unknown",
+      "text": "products like CyberCab, Semi, Optimus, and Megaparack, etc. continues to be at elevated levels"
+    },
+    {
+      "start": 1371.44,
+      "end": 1374.88,
+      "speaker_id": "unknown",
+      "text": "and we expect this trend to continue for the full year 2026."
+    },
+    {
+      "start": 1376.72,
+      "end": 1381.68,
+      "speaker_id": "unknown",
+      "text": "Net income was negatively impacted from mark-to-market charges on a Bitcoin holding,"
+    },
+    {
+      "start": 1381.68,
+      "end": 1388.08,
+      "speaker_id": "unknown",
+      "text": "which depreciated 23% as compared to the last quarter and the impact of unfavorable"
+    },
+    {
+      "start": 1388.08,
+      "end": 1395.12,
+      "speaker_id": "unknown",
+      "text": "impact of FX, primarily from our large intercom newborns. On the free cash flow front,"
+    },
+    {
+      "start": 1395.12,
+      "end": 1404.08,
+      "speaker_id": "unknown",
+      "text": "we ended up at 1.4 billion. We did end up capex being slightly below our previous guidance of"
+    },
+    {
+      "start": 1404.08,
+      "end": 1410.72,
+      "speaker_id": "unknown",
+      "text": "9 billion, but like as Elon already mentioned, this year is going to be a huge investment"
+    },
+    {
+      "start": 1410.72,
+      "end": 1417.6,
+      "speaker_id": "unknown",
+      "text": "year from a capex perspective. At the moment, we are expecting that capex would be in excess of 20"
+    },
+    {
+      "start": 1417.6,
+      "end": 1425.68,
+      "speaker_id": "unknown",
+      "text": "billion. We will be paying for six factories, namely the Refinery, LFP factories, CyberCab,"
+    },
+    {
+      "start": 1425.68,
+      "end": 1432.8,
+      "speaker_id": "unknown",
+      "text": "Semi, a new mega factory, the Optimus factory. On top of it, we will also be spending"
+    },
+    {
+      "start": 1432.8,
+      "end": 1439.44,
+      "speaker_id": "unknown",
+      "text": "money for building our AI compute infrastructure and we will continue investing in our existing"
+    },
+    {
+      "start": 1439.44,
+      "end": 1446.96,
+      "speaker_id": "unknown",
+      "text": "factories to build more capacity. And then also the related infrastructure along with it."
+    },
+    {
+      "start": 1446.96,
+      "end": 1453.92,
+      "speaker_id": "unknown",
+      "text": "And we'll also further expand our fleet of Robotaxi and Optimus. While this may seem a lot,"
+    },
+    {
+      "start": 1453.92,
+      "end": 1457.52,
+      "speaker_id": "unknown",
+      "text": "we believe this is the right strategy to position the company for the next era."
+    },
+    {
+      "start": 1458.16,
+      "end": 1462.64,
+      "speaker_id": "unknown",
+      "text": "And we'll make such investments, as Elon mentioned, in a very capital-efficient manner."
+    },
+    {
+      "start": 1463.44,
+      "end": 1469.52,
+      "speaker_id": "unknown",
+      "text": "Note that this does not include potential investments in solar cell manufacturing"
+    },
+    {
+      "start": 1469.52,
+      "end": 1475.92,
+      "speaker_id": "unknown",
+      "text": "or our tariff fab, as we're still in early phase and we plan to provide an update in future quarters."
+    },
+    {
+      "start": 1477.84,
+      "end": 1482.8,
+      "speaker_id": "unknown",
+      "text": "We're starting not the next chapter, but a new book on the progression of this company."
+    },
+    {
+      "start": 1483.68,
+      "end": 1490.64,
+      "speaker_id": "unknown",
+      "text": "2026 year would be when all of this began. While at times it feels daunting, it is going"
+    },
+    {
+      "start": 1490.64,
+      "end": 1496.64,
+      "speaker_id": "unknown",
+      "text": "to be the most exciting change in Tesla's history. And we could not have even dreamed of"
+    },
+    {
+      "start": 1496.64,
+      "end": 1501.52,
+      "speaker_id": "unknown",
+      "text": "embarking on this journey without the support of our customers and our investors."
+    },
+    {
+      "start": 1502.24,
+      "end": 1506.4,
+      "speaker_id": "unknown",
+      "text": "Thanks for, again, showing the confidence in us and let's get ready for a future of"
+    },
+    {
+      "start": 1506.4,
+      "end": 1511.76,
+      "speaker_id": "unknown",
+      "text": "amazing abundance. Thanks. Great. Thank you very much, Vebov."
+    },
+    {
+      "start": 1512.56,
+      "end": 1515.92,
+      "speaker_id": "unknown",
+      "text": "Now we're going to head over to investor questions. As always, we will start with"
+    },
+    {
+      "start": 1515.92,
+      "end": 1522.64,
+      "speaker_id": "unknown",
+      "text": "questions from say.com. The first question is, today there are approximately 90 million cars"
+    },
+    {
+      "start": 1522.64,
+      "end": 1528.32,
+      "speaker_id": "unknown",
+      "text": "sold globally each year. Does Tesla have a view, based on its robotaxi ambition,"
+    },
+    {
+      "start": 1528.32,
+      "end": 1533.52,
+      "speaker_id": "unknown",
+      "text": "what this number will be in five or 10 years? And how does this impact Tesla's EV strategy to"
+    },
+    {
+      "start": 1533.52,
+      "end": 1540.0,
+      "speaker_id": "unknown",
+      "text": "have more models? Yeah, thanks Travis. As Elon said, the future is autonomous and obviously"
+    },
+    {
+      "start": 1540.0,
+      "end": 1544.16,
+      "speaker_id": "unknown",
+      "text": "autonomy and cybercab are going to change the global market size and mix quite significantly."
+    },
+    {
+      "start": 1544.24,
+      "end": 1548.4,
+      "speaker_id": "unknown",
+      "text": "I think that's quite obvious. You know, general transportation is going to be better served by"
+    },
+    {
+      "start": 1548.4,
+      "end": 1552.8,
+      "speaker_id": "unknown",
+      "text": "autonomy as it will be safer and cheaper. And over 90% of vehicle miles traveled are with"
+    },
+    {
+      "start": 1552.8,
+      "end": 1557.36,
+      "speaker_id": "unknown",
+      "text": "two or less passengers now, which is why we designed cybercab that way. In this new autonomous"
+    },
+    {
+      "start": 1557.36,
+      "end": 1561.52,
+      "speaker_id": "unknown",
+      "text": "market, we at Tesla have the advantage of efficiency, cost, and manufacturing at scale"
+    },
+    {
+      "start": 1561.52,
+      "end": 1566.48,
+      "speaker_id": "unknown",
+      "text": "that really no one else has. And we've built that over the last decades. And we believe"
+    },
+    {
+      "start": 1566.48,
+      "end": 1569.44,
+      "speaker_id": "unknown",
+      "text": "that that segment that we are creating will grow a million zero per year."
+    },
+    {
+      "start": 1575.33,
+      "end": 1584.53,
+      "speaker_id": "unknown",
+      "text": "Just to add to what Lars said there, the point that Lars made, which is that 90% of miles driven"
+    },
+    {
+      "start": 1584.53,
+      "end": 1590.45,
+      "speaker_id": "unknown",
+      "text": "are with one or two passengers or one or two occupants, essentially, is very important one."
+    },
+    {
+      "start": 1591.57,
+      "end": 1598.77,
+      "speaker_id": "unknown",
+      "text": "Because that implies that the cybercab, which is a dedicated two seater"
+    },
+    {
+      "start": 1599.01,
+      "end": 1605.01,
+      "speaker_id": "unknown",
+      "text": "or dedicated robotaxi, it's a little confusing with the terms robotaxi and cybercab. Sorry about"
+    },
+    {
+      "start": 1605.01,
+      "end": 1610.05,
+      "speaker_id": "unknown",
+      "text": "the confusion. And in fact, in some states, we're not allowed to use the word cab or taxi. So"
+    },
+    {
+      "start": 1610.05,
+      "end": 1615.97,
+      "speaker_id": "unknown",
+      "text": "it's going to get even more strange. It's going to be like cyber vehicle or something, cybercar."
+    },
+    {
+      "start": 1617.33,
+      "end": 1623.01,
+      "speaker_id": "unknown",
+      "text": "But the cybercab, which is a specific vehicle model that we're making, does not have a"
+    },
+    {
+      "start": 1623.09,
+      "end": 1630.29,
+      "speaker_id": "unknown",
+      "text": "steering wheel or pedals. So this is clearly, you know, there's no, you know, there's no"
+    },
+    {
+      "start": 1630.29,
+      "end": 1633.97,
+      "speaker_id": "unknown",
+      "text": "fullback mechanism here. It's like this car either drives itself or it does not drive."
+    },
+    {
+      "start": 1634.93,
+      "end": 1643.41,
+      "speaker_id": "unknown",
+      "text": "And we expect to start production in April. As always, it's an S curve of the production"
+    },
+    {
+      "start": 1643.41,
+      "end": 1648.21,
+      "speaker_id": "unknown",
+      "text": "rate is an S curve. So it starts off very slowly and then grows exponentially. Then you"
+    },
+    {
+      "start": 1648.21,
+      "end": 1653.73,
+      "speaker_id": "unknown",
+      "text": "hit the linear and then ultimately, you know, it asymptotes at what your target volume is."
+    },
+    {
+      "start": 1654.37,
+      "end": 1660.21,
+      "speaker_id": "unknown",
+      "text": "So we would expect over time to make"
+    },
+    {
+      "start": 1662.85,
+      "end": 1668.61,
+      "speaker_id": "unknown",
+      "text": "far more cybercabs than all of our other vehicles combined. Given that 90% of"
+    },
+    {
+      "start": 1670.45,
+      "end": 1676.13,
+      "speaker_id": "unknown",
+      "text": "distance driven or distance being, distance traveled exactly no longer driving,"
+    },
+    {
+      "start": 1678.77,
+      "end": 1688.77,
+      "speaker_id": "unknown",
+      "text": "is one or two people. I think it's like 80% is just one. So it would mean that long term"
+    },
+    {
+      "start": 1690.37,
+      "end": 1697.25,
+      "speaker_id": "unknown",
+      "text": "cybercab would make several times more cybercabs per year than all of our other vehicles combined."
+    },
+    {
+      "start": 1699.95,
+      "end": 1707.55,
+      "speaker_id": "unknown",
+      "text": "Great. Thank you so much. The next question, a bit related. Are there still plans to launch"
+    },
+    {
+      "start": 1707.55,
+      "end": 1712.75,
+      "speaker_id": "unknown",
+      "text": "new models to address different price segments and vehicle types, which could materially expand"
+    },
+    {
+      "start": 1712.75,
+      "end": 1718.35,
+      "speaker_id": "unknown",
+      "text": "the TAM for Tesla? Yeah, to further on what we were just talking about, we've launched our least"
+    },
+    {
+      "start": 1718.35,
+      "end": 1724.43,
+      "speaker_id": "unknown",
+      "text": "expensive models ever over the last few months and are continually expand those models globally."
+    },
+    {
+      "start": 1724.43,
+      "end": 1727.55,
+      "speaker_id": "unknown",
+      "text": "And over the last decade, we have continually brought down the cost of our vehicles without"
+    },
+    {
+      "start": 1727.55,
+      "end": 1732.27,
+      "speaker_id": "unknown",
+      "text": "sacrificing range performance or premuteness. And we'll continue to do that, as Vaibhav said,"
+    },
+    {
+      "start": 1732.27,
+      "end": 1735.23,
+      "speaker_id": "unknown",
+      "text": "investing in our factories. But these are all trade-offs of where we spend our time or"
+    },
+    {
+      "start": 1735.23,
+      "end": 1740.67,
+      "speaker_id": "unknown",
+      "text": "money. And to Elon's point just now, with cybercab coming, we're aiming to bring that Tesla premium"
+    },
+    {
+      "start": 1740.67,
+      "end": 1745.07,
+      "speaker_id": "unknown",
+      "text": "ride experience to our largest market yet. That could be five or 10 times our current levels"
+    },
+    {
+      "start": 1745.07,
+      "end": 1749.95,
+      "speaker_id": "unknown",
+      "text": "of production. This new autonomous market, you have to start thinking about us as moving to"
+    },
+    {
+      "start": 1749.95,
+      "end": 1754.75,
+      "speaker_id": "unknown",
+      "text": "providing transportation as a service more than the total addressable market for the"
+    },
+    {
+      "start": 1754.75,
+      "end": 1759.47,
+      "speaker_id": "unknown",
+      "text": "purchase vehicles alone. And of course, we do have plans to have robotaxies in various"
+    },
+    {
+      "start": 1759.47,
+      "end": 1763.47,
+      "speaker_id": "unknown",
+      "text": "shapes and sizes, but obviously cybercab will be the grand majority of that volume."
+    },
+    {
+      "start": 1764.11,
+      "end": 1768.83,
+      "speaker_id": "unknown",
+      "text": "Yeah, the vast majority of miles traveled will be autonomous in the future."
+    },
+    {
+      "start": 1771.39,
+      "end": 1775.63,
+      "speaker_id": "unknown",
+      "text": "You know, I would say probably less than, I'm just guessing, but probably less than five percent of"
+    },
+    {
+      "start": 1775.63,
+      "end": 1780.99,
+      "speaker_id": "unknown",
+      "text": "miles driven will be where somebody's actually driving the car themselves in the future, maybe"
+    },
+    {
+      "start": 1780.99,
+      "end": 1789.15,
+      "speaker_id": "unknown",
+      "text": "as low as one percent. Great. The next question is, historically, Tesla has spoken about gross"
+    },
+    {
+      "start": 1789.15,
+      "end": 1793.39,
+      "speaker_id": "unknown",
+      "text": "margin per model. Are there standalone gross margin targets for the current models,"
+    },
+    {
+      "start": 1793.47,
+      "end": 1796.03,
+      "speaker_id": "unknown",
+      "text": "excluding the benefits for FSD sales?"
+    },
+    {
+      "start": 1797.15,
+      "end": 1802.03,
+      "speaker_id": "unknown",
+      "text": "You know, we've talked about this with the previous two questions, but transportation,"
+    },
+    {
+      "start": 1802.03,
+      "end": 1807.71,
+      "speaker_id": "unknown",
+      "text": "as we know, is changing. And I think we cannot keep applying the same framework from a car sales"
+    },
+    {
+      "start": 1807.71,
+      "end": 1814.75,
+      "speaker_id": "unknown",
+      "text": "model to the future, what we are trying to do. So it has to be looked at it more holistically."
+    },
+    {
+      "start": 1814.75,
+      "end": 1820.99,
+      "speaker_id": "unknown",
+      "text": "In autonomy, software will be the driver for growth from now. And as we aim to maximize"
+    },
+    {
+      "start": 1820.99,
+      "end": 1827.55,
+      "speaker_id": "unknown",
+      "text": "the global feed, we've been laser focused on cogs from our side to make sure, because that is"
+    },
+    {
+      "start": 1827.55,
+      "end": 1833.55,
+      "speaker_id": "unknown",
+      "text": "something which we manage. So we will keep focusing on that. But I think we need to look"
+    },
+    {
+      "start": 1833.55,
+      "end": 1839.23,
+      "speaker_id": "unknown",
+      "text": "at it from a different dimension. Yeah, like this cybercab that is the whole design of cybercab"
+    },
+    {
+      "start": 1840.27,
+      "end": 1845.95,
+      "speaker_id": "unknown",
+      "text": "was to optimize the fully considered cost per mile of autonomous driving."
+    },
+    {
+      "start": 1846.91,
+      "end": 1850.11,
+      "speaker_id": "unknown",
+      "text": "And it's a different design problem than if you're trying to design"
+    },
+    {
+      "start": 1850.99,
+      "end": 1854.75,
+      "speaker_id": "unknown",
+      "text": "cars for people who will be driving versus being driven."
+    },
+    {
+      "start": 1856.83,
+      "end": 1861.95,
+      "speaker_id": "unknown",
+      "text": "And so cybercab is, like I said, super optimized for"
+    },
+    {
+      "start": 1863.95,
+      "end": 1871.63,
+      "speaker_id": "unknown",
+      "text": "minimum cost per mile and also for a much higher duty cycle. So we would expect cybercab to be"
+    },
+    {
+      "start": 1872.19,
+      "end": 1882.35,
+      "speaker_id": "unknown",
+      "text": "used probably 50 or 60 hours a week, instead of the 10 or 11 hours a week that a driven vehicle"
+    },
+    {
+      "start": 1882.35,
+      "end": 1887.31,
+      "speaker_id": "unknown",
+      "text": "is used. So typically people will drive their car for an hour and a half a day on average,"
+    },
+    {
+      "start": 1887.31,
+      "end": 1895.23,
+      "speaker_id": "unknown",
+      "text": "so it's like 10 hours per week out of 168. But I think an autonomous vehicle is likely to be"
+    },
+    {
+      "start": 1896.11,
+      "end": 1904.19,
+      "speaker_id": "unknown",
+      "text": "used probably five times as often, which means that you need to design the vehicle for"
+    },
+    {
+      "start": 1904.99,
+      "end": 1910.91,
+      "speaker_id": "unknown",
+      "text": "a much more wear and tear per unit time and much more resilient. It's more like a commercial truck"
+    },
+    {
+      "start": 1912.83,
+      "end": 1919.87,
+      "speaker_id": "unknown",
+      "text": "that's in continuous operation or close to continuous operation is how you design"
+    },
+    {
+      "start": 1920.59,
+      "end": 1928.99,
+      "speaker_id": "unknown",
+      "text": "an autonomous vehicle. And so we will have larger vehicles in the cybercab in the future"
+    },
+    {
+      "start": 1928.99,
+      "end": 1933.87,
+      "speaker_id": "unknown",
+      "text": "that are designed for full autonomy. And we've actually shown pictures of this and in fact"
+    },
+    {
+      "start": 1933.87,
+      "end": 1939.71,
+      "speaker_id": "unknown",
+      "text": "have shown prototypes. So this is not exactly a secret. In fact, we've given people rides in them."
+    },
+    {
+      "start": 1939.71,
+      "end": 1947.23,
+      "speaker_id": "unknown",
+      "text": "So we're not keeping this hiding this light under a bushel here. It's like we're literally"
+    },
+    {
+      "start": 1947.31,
+      "end": 1954.67,
+      "speaker_id": "unknown",
+      "text": "saying what we're going to do and have said we're going to do for a while. So I think long"
+    },
+    {
+      "start": 1954.67,
+      "end": 1960.67,
+      "speaker_id": "unknown",
+      "text": "term we would really the only vehicles that we'll make will be autonomous vehicles,"
+    },
+    {
+      "start": 1961.23,
+      "end": 1968.83,
+      "speaker_id": "unknown",
+      "text": "with the exception of the next generation Roadster, which we're hoping to debut in April."
+    },
+    {
+      "start": 1969.31,
+      "end": 1974.27,
+      "speaker_id": "unknown",
+      "text": "Hopefully. It's going to be something out of this world."
+    },
+    {
+      "start": 1976.11,
+      "end": 1982.59,
+      "speaker_id": "unknown",
+      "text": "Fantastic. The next question we'd unfortunately have to skip because it's not related to Tesla."
+    },
+    {
+      "start": 1982.59,
+      "end": 1989.71,
+      "speaker_id": "unknown",
+      "text": "And we would like to remind folks who use the SAE platform to please focus these"
+    },
+    {
+      "start": 1989.71,
+      "end": 1995.07,
+      "speaker_id": "unknown",
+      "text": "questions on Tesla. So with that in mind, we're going to move on to the next question,"
+    },
+    {
+      "start": 1995.15,
+      "end": 1999.31,
+      "speaker_id": "unknown",
+      "text": "which is what is the current bottleneck to increase the robot taxi deployment"
+    },
+    {
+      "start": 1999.31,
+      "end": 2004.83,
+      "speaker_id": "unknown",
+      "text": "and personal use unsupervised FSD? The safety and performance of the most recent models."
+    },
+    {
+      "start": 2005.47,
+      "end": 2009.07,
+      "speaker_id": "unknown",
+      "text": "Is it the safety and performance of the most recent models or is it people to monitor the"
+    },
+    {
+      "start": 2009.79,
+      "end": 2015.47,
+      "speaker_id": "unknown",
+      "text": "robot taxis in car or remotely? Or is there some other blocker? I don't know,"
+    },
+    {
+      "start": 2015.47,
+      "end": 2022.35,
+      "speaker_id": "unknown",
+      "text": "Shilke, if you want to kick off on this one. Yeah, we have scaled the robot taxi service"
+    },
+    {
+      "start": 2022.35,
+      "end": 2027.55,
+      "speaker_id": "unknown",
+      "text": "that's available to customers over the last year in order to just learn these scaling problems"
+    },
+    {
+      "start": 2027.55,
+      "end": 2034.51,
+      "speaker_id": "unknown",
+      "text": "without having to wait for the unsupervised. 2 goes 1. It's like learn as much as possible from the"
+    },
+    {
+      "start": 2035.07,
+      "end": 2039.31,
+      "speaker_id": "unknown",
+      "text": "fleet with the safety monitors. And secondly, we laser focus for the engineering team to"
+    },
+    {
+      "start": 2039.31,
+      "end": 2046.67,
+      "speaker_id": "unknown",
+      "text": "solve the unsupervised FSD problem. I think we did both. By the end of last year, we had a"
+    },
+    {
+      "start": 2046.67,
+      "end": 2051.23,
+      "speaker_id": "unknown",
+      "text": "long tail of issues that we were able to churn through. And then in the last couple of"
+    },
+    {
+      "start": 2051.23,
+      "end": 2057.95,
+      "speaker_id": "unknown",
+      "text": "weeks, we had started our unsupervised robot taxi service to public customers in Austin. I think"
+    },
+    {
+      "start": 2057.95,
+      "end": 2062.35,
+      "speaker_id": "unknown",
+      "text": "some customers took rides last week and also service continues today without any rear car or"
+    },
+    {
+      "start": 2062.35,
+      "end": 2067.87,
+      "speaker_id": "unknown",
+      "text": "something like that. Separately, we did scale the fleet size in the Bay Area and in Austin."
+    },
+    {
+      "start": 2067.87,
+      "end": 2072.99,
+      "speaker_id": "unknown",
+      "text": "And through that, we learned issues with charging and other issues that we would have seen"
+    },
+    {
+      "start": 2072.99,
+      "end": 2077.23,
+      "speaker_id": "unknown",
+      "text": "once we sort of scale the unsupervised fleet. So both are happening in parallel."
+    },
+    {
+      "start": 2078.19,
+      "end": 2084.11,
+      "speaker_id": "unknown",
+      "text": "A variant of the software that's used for the robot taxi service was shipped to customers with"
+    },
+    {
+      "start": 2084.11,
+      "end": 2090.51,
+      "speaker_id": "unknown",
+      "text": "V14. And customers saw a huge jump in performance, a lot of happy feedback from customers."
+    },
+    {
+      "start": 2091.07,
+      "end": 2095.47,
+      "speaker_id": "unknown",
+      "text": "So and since then we have improved the software significantly as well. And customers will"
+    },
+    {
+      "start": 2095.47,
+      "end": 2100.03,
+      "speaker_id": "unknown",
+      "text": "continue to see with their own software releases that the software is so good that they're"
+    },
+    {
+      "start": 2100.03,
+      "end": 2106.19,
+      "speaker_id": "unknown",
+      "text": "like screaming to remove the tire monitoring software because they're bored inside the car"
+    },
+    {
+      "start": 2106.19,
+      "end": 2112.7,
+      "speaker_id": "unknown",
+      "text": "too much. Adding to that a little bit with what Ashok said about learning about our charging and"
+    },
+    {
+      "start": 2112.7,
+      "end": 2117.1,
+      "speaker_id": "unknown",
+      "text": "service needs. You know, we're using our vast network of charging and service centers that"
+    },
+    {
+      "start": 2117.1,
+      "end": 2121.02,
+      "speaker_id": "unknown",
+      "text": "really only Tesla has in this space to jumpstart our infrastructure build out needs to get ahead"
+    },
+    {
+      "start": 2121.02,
+      "end": 2125.18,
+      "speaker_id": "unknown",
+      "text": "of robot taxi autonomous vehicle demand. And we excite that because of this network,"
+    },
+    {
+      "start": 2125.18,
+      "end": 2130.62,
+      "speaker_id": "unknown",
+      "text": "we are the only company capable of scaling at the rate that is needed for the tsunami of"
+    },
+    {
+      "start": 2130.62,
+      "end": 2137.78,
+      "speaker_id": "unknown",
+      "text": "autonomy that is coming. Yeah. Great. Moving on to the next question. After the unveil of"
+    },
+    {
+      "start": 2137.78,
+      "end": 2143.46,
+      "speaker_id": "unknown",
+      "text": "the Cybertruck, Elon stated that if it didn't sell well, Tesla would build a more conventional"
+    },
+    {
+      "start": 2143.46,
+      "end": 2148.74,
+      "speaker_id": "unknown",
+      "text": "looking pickup. How practical would it be to create this new design on the Cybertruck architecture"
+    },
+    {
+      "start": 2148.74,
+      "end": 2154.98,
+      "speaker_id": "unknown",
+      "text": "and could it be conveniently built on the existing production lines? Actually, in its segment,"
+    },
+    {
+      "start": 2154.98,
+      "end": 2159.38,
+      "speaker_id": "unknown",
+      "text": "Cybertruck continues to be a leader and is selling more than any electric electric"
+    },
+    {
+      "start": 2159.38,
+      "end": 2164.34,
+      "speaker_id": "unknown",
+      "text": "truck out there while our competition continues to pull back. But to the question itself,"
+    },
+    {
+      "start": 2164.34,
+      "end": 2168.58,
+      "speaker_id": "unknown",
+      "text": "from a line standpoint, we always designed our lines to be super flexible. We built three and Y"
+    },
+    {
+      "start": 2168.58,
+      "end": 2173.54,
+      "speaker_id": "unknown",
+      "text": "on the same line. We built SNX on the same line still, showing that we can do that. The Cybertruck"
+    },
+    {
+      "start": 2173.54,
+      "end": 2178.34,
+      "speaker_id": "unknown",
+      "text": "line was designed in the same way and is one of our most fully ready for autonomy platforms."
+    },
+    {
+      "start": 2180.1,
+      "end": 2188.26,
+      "speaker_id": "unknown",
+      "text": "Yeah. But yeah, we will transition the Cybertruck line to just a fully autonomous line."
+    },
+    {
+      "start": 2189.14,
+      "end": 2194.74,
+      "speaker_id": "unknown",
+      "text": "And there's obviously a market there for cargo delivery, like you say, like localized cargo"
+    },
+    {
+      "start": 2194.74,
+      "end": 2201.94,
+      "speaker_id": "unknown",
+      "text": "delivery within a city within a few hundred miles, something like that. There's a lot"
+    },
+    {
+      "start": 2201.94,
+      "end": 2207.86,
+      "speaker_id": "unknown",
+      "text": "of cargo that needs to move locally within a city and an autonomous Cybertruck could be"
+    },
+    {
+      "start": 2207.86,
+      "end": 2215.3,
+      "speaker_id": "unknown",
+      "text": "very useful for that. Great. Moving on to the next question. Regarding Optimus,"
+    },
+    {
+      "start": 2215.3,
+      "end": 2219.22,
+      "speaker_id": "unknown",
+      "text": "could you share the current number of units deployed in Tesla factories and actively"
+    },
+    {
+      "start": 2219.3,
+      "end": 2223.7,
+      "speaker_id": "unknown",
+      "text": "performing production tasks? What specific roles or operations are they handling,"
+    },
+    {
+      "start": 2223.7,
+      "end": 2227.06,
+      "speaker_id": "unknown",
+      "text": "and how has their integration impacted factory efficiency or output?"
+    },
+    {
+      "start": 2229.86,
+      "end": 2236.5,
+      "speaker_id": "unknown",
+      "text": "Yeah, we're still very much at the early stages of Optimus. It's still in the R&D phase."
+    },
+    {
+      "start": 2237.7,
+      "end": 2248.42,
+      "speaker_id": "unknown",
+      "text": "So we have had Optimus do some basic tasks in the factory, but as we iterate on new versions"
+    },
+    {
+      "start": 2248.42,
+      "end": 2260.82,
+      "speaker_id": "unknown",
+      "text": "of Optimus, we deprecate the old versions. And so I wouldn't say it's not in usage enough"
+    },
+    {
+      "start": 2260.82,
+      "end": 2265.46,
+      "speaker_id": "unknown",
+      "text": "factories in a material way. It's more so that the robot can learn."
+    },
+    {
+      "start": 2268.5,
+      "end": 2274.98,
+      "speaker_id": "unknown",
+      "text": "We wouldn't expect to have any kind of significant Optimus production volume until"
+    },
+    {
+      "start": 2275.62,
+      "end": 2283.14,
+      "speaker_id": "unknown",
+      "text": "probably the end of this year. Great. And Optimus Gen 3 is an awesome robot that"
+    },
+    {
+      "start": 2285.3,
+      "end": 2289.3,
+      "speaker_id": "unknown",
+      "text": "it's an awesome robot that minimizes any differences. Basically, it looks like a human."
+    },
+    {
+      "start": 2289.3,
+      "end": 2295.06,
+      "speaker_id": "unknown",
+      "text": "People could be easily confused that it's a human. And this helps our strategy for the A2"
+    },
+    {
+      "start": 2295.06,
+      "end": 2300.66,
+      "speaker_id": "unknown",
+      "text": "because you can learn from how humans do these tasks. And it's very easy to teach the robot"
+    },
+    {
+      "start": 2300.66,
+      "end": 2305.78,
+      "speaker_id": "unknown",
+      "text": "doing the same way as opposed to previous robots. Yeah, I mean, I guess one thing I should"
+    },
+    {
+      "start": 2305.86,
+      "end": 2312.66,
+      "speaker_id": "unknown",
+      "text": "say is there's a lot of news of various companies announcing layoffs and whatnot."
+    },
+    {
+      "start": 2313.06,
+      "end": 2319.7,
+      "speaker_id": "unknown",
+      "text": "But at our Tesla factory in Fremont, we actually expect to increase headcount over time"
+    },
+    {
+      "start": 2321.86,
+      "end": 2329.54,
+      "speaker_id": "unknown",
+      "text": "and to significantly increase output from our factories. So we don't have any"
+    },
+    {
+      "start": 2329.54,
+      "end": 2336.83,
+      "speaker_id": "unknown",
+      "text": "layoff plans. We expect to actually increase headcount. Great. The next question,"
+    },
+    {
+      "start": 2338.43,
+      "end": 2344.11,
+      "speaker_id": "unknown",
+      "text": "similar to the other autonomy questions, but slightly different. When is FSD going to be 100%"
+    },
+    {
+      "start": 2344.11,
+      "end": 2351.82,
+      "speaker_id": "unknown",
+      "text": "unsupervised? Well, it is 100% unsupervised and FSD is 100% unsupervised. I mean,"
+    },
+    {
+      "start": 2352.86,
+      "end": 2357.58,
+      "speaker_id": "unknown",
+      "text": "we obviously have cars operating with no one in them and no safety monitor and no follow car"
+    },
+    {
+      "start": 2357.66,
+      "end": 2365.58,
+      "speaker_id": "unknown",
+      "text": "or anything like that in Austin right now. For customers, we're being just very cautious with"
+    },
+    {
+      "start": 2365.58,
+      "end": 2372.3,
+      "speaker_id": "unknown",
+      "text": "the rollout. I mean, with each successive version as we prove it out and we make sure that there are"
+    },
+    {
+      "start": 2372.3,
+      "end": 2381.66,
+      "speaker_id": "unknown",
+      "text": "no sort of unique issues in particular cities because sometimes you get some very difficult"
+    },
+    {
+      "start": 2381.66,
+      "end": 2385.74,
+      "speaker_id": "unknown",
+      "text": "intersection. And it'll be an intersection where a lot of humans have accidents, by the"
+    },
+    {
+      "start": 2385.74,
+      "end": 2392.38,
+      "speaker_id": "unknown",
+      "text": "way. There's some pretty nutty intersections where a lot of humans make mistakes and have accidents"
+    },
+    {
+      "start": 2392.38,
+      "end": 2401.42,
+      "speaker_id": "unknown",
+      "text": "in various cities. So we want to make sure that FSD can handle those unusual intersections."
+    },
+    {
+      "start": 2403.18,
+      "end": 2407.98,
+      "speaker_id": "unknown",
+      "text": "Like if you take LA, for example, where Wilshire and Santa Monica combined is like there's about,"
+    },
+    {
+      "start": 2408.94,
+      "end": 2416.38,
+      "speaker_id": "unknown",
+      "text": "I don't know, 20 traffic lights and people are constantly having accidents there. So you want"
+    },
+    {
+      "start": 2416.38,
+      "end": 2425.66,
+      "speaker_id": "unknown",
+      "text": "to make sure that FSD can handle unique things in a particular city. And we're also just being"
+    },
+    {
+      "start": 2425.66,
+      "end": 2432.86,
+      "speaker_id": "unknown",
+      "text": "paranoid about safety. But with each successive release of FSD, we will reduce the amount of"
+    },
+    {
+      "start": 2433.42,
+      "end": 2438.06,
+      "speaker_id": "unknown",
+      "text": "driver monitoring that's needed proportionate to the safety of the FSD build."
+    },
+    {
+      "start": 2442.34,
+      "end": 2449.14,
+      "speaker_id": "unknown",
+      "text": "Great. As it relates to RoboTaxi, what has surprised you about the rollout so far?"
+    },
+    {
+      "start": 2449.94,
+      "end": 2454.5,
+      "speaker_id": "unknown",
+      "text": "We've talked about what's constrained the fleet expansion to date, but it appears there are"
+    },
+    {
+      "start": 2454.5,
+      "end": 2458.18,
+      "speaker_id": "unknown",
+      "text": "200 vehicles based on public tracking. Is that something that we can confirm?"
+    },
+    {
+      "start": 2461.2,
+      "end": 2464.96,
+      "speaker_id": "unknown",
+      "text": "I wouldn't say there's anything that really surprised us because we're a large fleet,"
+    },
+    {
+      "start": 2464.96,
+      "end": 2469.28,
+      "speaker_id": "unknown",
+      "text": "we had all the metrics. So there was sort of a surprise. It was just continued work"
+    },
+    {
+      "start": 2469.28,
+      "end": 2474.24,
+      "speaker_id": "unknown",
+      "text": "to grind down on the long tail of issues. And that's what enabled us to launch the unsupervised"
+    },
+    {
+      "start": 2474.24,
+      "end": 2486.8,
+      "speaker_id": "unknown",
+      "text": "service in Austin. Yeah. And I mean, in terms of RoboTaxi vehicles carrying paid customers,"
+    },
+    {
+      "start": 2487.36,
+      "end": 2493.52,
+      "speaker_id": "unknown",
+      "text": "I think we're well over 500 at this point between the Bay Area and Austin."
+    },
+    {
+      "start": 2495.6,
+      "end": 2498.96,
+      "speaker_id": "unknown",
+      "text": "Yeah, there's varying amounts of vehicles depending on the load. But yeah,"
+    },
+    {
+      "start": 2498.96,
+      "end": 2502.64,
+      "speaker_id": "unknown",
+      "text": "you can have more vehicles doing peak times and then fewer vehicles in the off hours."
+    },
+    {
+      "start": 2503.6,
+      "end": 2510.88,
+      "speaker_id": "unknown",
+      "text": "Yeah. This will probably double every month type of thing. It's on an exponential curve."
+    },
+    {
+      "start": 2513.28,
+      "end": 2518.32,
+      "speaker_id": "unknown",
+      "text": "I mean, one other thing people forget that we've been deliberate on all this"
+    },
+    {
+      "start": 2518.32,
+      "end": 2522.8,
+      "speaker_id": "unknown",
+      "text": "in the sense that we have the supporting infrastructure already being in place,"
+    },
+    {
+      "start": 2522.8,
+      "end": 2528.32,
+      "speaker_id": "unknown",
+      "text": "whether it's service centers, charging. Yes, we'll have to augment as the fleet grows,"
+    },
+    {
+      "start": 2528.32,
+      "end": 2535.28,
+      "speaker_id": "unknown",
+      "text": "depending upon the density of where the demand is and whatnot. But it's not something like"
+    },
+    {
+      "start": 2535.28,
+      "end": 2541.28,
+      "speaker_id": "unknown",
+      "text": "we just stumbled upon it and we're starting to, we've been at it for years. Yes, not every"
+    },
+    {
+      "start": 2541.28,
+      "end": 2546.72,
+      "speaker_id": "unknown",
+      "text": "city is designed the same way. Same thing. Our infrastructure is also not the same in"
+    },
+    {
+      "start": 2546.72,
+      "end": 2554.88,
+      "speaker_id": "unknown",
+      "text": "every city, but you have to give us credit that it's been a journey. And like Lars said,"
+    },
+    {
+      "start": 2554.88,
+      "end": 2559.28,
+      "speaker_id": "unknown",
+      "text": "if there's some company which can do it, we've already been at it, so we should be able to"
+    },
+    {
+      "start": 2559.28,
+      "end": 2566.82,
+      "speaker_id": "unknown",
+      "text": "deliver much better. Great. The next question is about chase cars, which we already covered."
+    },
+    {
+      "start": 2567.7,
+      "end": 2572.98,
+      "speaker_id": "unknown",
+      "text": "So moving on to the last question, Elon, you've been spending significant personal time"
+    },
+    {
+      "start": 2572.98,
+      "end": 2577.14,
+      "speaker_id": "unknown",
+      "text": "on Tesla's chip design. Yeah. What was the forcing function behind this increased"
+    },
+    {
+      "start": 2577.14,
+      "end": 2581.94,
+      "speaker_id": "unknown",
+      "text": "involvement? And do you think external chip sales will represent a significant portion"
+    },
+    {
+      "start": 2581.94,
+      "end": 2590.5,
+      "speaker_id": "unknown",
+      "text": "of Tesla's valuation by the end of the decade? Well, I tend to spend time on whatever the most"
+    },
+    {
+      "start": 2590.5,
+      "end": 2598.1,
+      "speaker_id": "unknown",
+      "text": "critical issue is for the company and completing the AI5 chip design and having it be a great chip"
+    },
+    {
+      "start": 2598.1,
+      "end": 2603.62,
+      "speaker_id": "unknown",
+      "text": "is arguably the number one most critical thing to get done, which is why I'm spending more"
+    },
+    {
+      "start": 2603.62,
+      "end": 2610.02,
+      "speaker_id": "unknown",
+      "text": "time on that than currently anything else at Tesla. I spend pretty much every Saturday"
+    },
+    {
+      "start": 2610.02,
+      "end": 2619.94,
+      "speaker_id": "unknown",
+      "text": "on this and a chunk of every Tuesday. So if I'm spending my Saturdays on something,"
+    },
+    {
+      "start": 2620.82,
+      "end": 2626.98,
+      "speaker_id": "unknown",
+      "text": "it's going to be something pretty important. I do think AI5 will be a very good chip,"
+    },
+    {
+      "start": 2627.46,
+      "end": 2635.7,
+      "speaker_id": "unknown",
+      "text": "and I feel quite confident about the design at this point. And then AI6, which will follow that,"
+    },
+    {
+      "start": 2637.78,
+      "end": 2643.78,
+      "speaker_id": "unknown",
+      "text": "aspirationally, would follow that in under a year, will be yet another big leap beyond AI5."
+    },
+    {
+      "start": 2644.42,
+      "end": 2648.5,
+      "speaker_id": "unknown",
+      "text": "So I feel pretty good about our chip strategy right now."
+    },
+    {
+      "start": 2649.38,
+      "end": 2657.62,
+      "speaker_id": "unknown",
+      "text": "But in terms of selling it outside of Tesla, we first need to make sure we have enough chips for"
+    },
+    {
+      "start": 2658.18,
+      "end": 2665.3,
+      "speaker_id": "unknown",
+      "text": "all of our vehicle production and all of our optimist production. And then we will actually"
+    },
+    {
+      "start": 2665.3,
+      "end": 2671.54,
+      "speaker_id": "unknown",
+      "text": "use the AI5 chips in our data centers. We already use the AI4 chips in our data centers. So when"
+    },
+    {
+      "start": 2671.54,
+      "end": 2679.86,
+      "speaker_id": "unknown",
+      "text": "we do training, it's a combination of the AI4 chips and NVIDIA hardware, primarily that we"
+    },
+    {
+      "start": 2679.86,
+      "end": 2688.82,
+      "speaker_id": "unknown",
+      "text": "do training with. But to say by the end of the decade, I mean, that's like things are changing"
+    },
+    {
+      "start": 2688.82,
+      "end": 2701.89,
+      "speaker_id": "unknown",
+      "text": "so fast, it's hard to imagine what happens at the end of the decade. I mean, when I look"
+    },
+    {
+      "start": 2701.97,
+      "end": 2708.69,
+      "speaker_id": "unknown",
+      "text": "ahead at, let's say, what's the limiting factor for Tesla growth? If you go, say, three or four years"
+    },
+    {
+      "start": 2708.69,
+      "end": 2719.73,
+      "speaker_id": "unknown",
+      "text": "out, I think it actually is chip production. Is there enough AI logic and enough memory,"
+    },
+    {
+      "start": 2719.73,
+      "end": 2731.01,
+      "speaker_id": "unknown",
+      "text": "enough RAM for our volume? And right now, I see that as being the thing that probably limits"
+    },
+    {
+      "start": 2731.01,
+      "end": 2739.73,
+      "speaker_id": "unknown",
+      "text": "our growth in three or four years, which would imply that we're not selling chips outside of Tesla"
+    },
+    {
+      "start": 2740.61,
+      "end": 2753.33,
+      "speaker_id": "unknown",
+      "text": "because we need them. And in fact, I think it's going to make sense. And this is definitely going"
+    },
+    {
+      "start": 2754.05,
+      "end": 2760.45,
+      "speaker_id": "unknown",
+      "text": "to be a sort of a controversial thing. But I think Tesla needs to build a tariff ab."
+    },
+    {
+      "start": 2761.81,
+      "end": 2770.05,
+      "speaker_id": "unknown",
+      "text": "You know, I mentioned this at the stakeholder meeting. But even when we look at the output of,"
+    },
+    {
+      "start": 2770.05,
+      "end": 2776.37,
+      "speaker_id": "unknown",
+      "text": "the best case output of all of our key suppliers, and I'd say even beyond suppliers like strategic"
+    },
+    {
+      "start": 2776.37,
+      "end": 2786.61,
+      "speaker_id": "unknown",
+      "text": "partners like Samsung, TSMC, and Micron, and we say like, what's the most you could possibly make?"
+    },
+    {
+      "start": 2788.37,
+      "end": 2797.97,
+      "speaker_id": "unknown",
+      "text": "Then it's not enough. So I think in order to remove the constraint, the probable constraint in"
+    },
+    {
+      "start": 2797.97,
+      "end": 2804.13,
+      "speaker_id": "unknown",
+      "text": "three or four years, we're going to have to build a Tesla tariff ab, a very big"
+    },
+    {
+      "start": 2805.01,
+      "end": 2815.73,
+      "speaker_id": "unknown",
+      "text": "fab that includes logic, memory, and packaging domestically. And that's actually also going"
+    },
+    {
+      "start": 2815.73,
+      "end": 2821.81,
+      "speaker_id": "unknown",
+      "text": "to be very important to ensure that we are protected against any geopolitical risks."
+    },
+    {
+      "start": 2822.29,
+      "end": 2829.09,
+      "speaker_id": "unknown",
+      "text": "I think people may be underweighting some of the geopolitical risks that are going to be"
+    },
+    {
+      "start": 2829.97,
+      "end": 2839.17,
+      "speaker_id": "unknown",
+      "text": "a major factor in a few years. So now, a lot of people will say like, that's crazy."
+    },
+    {
+      "start": 2839.17,
+      "end": 2844.37,
+      "speaker_id": "unknown",
+      "text": "Fabs are really hard. I'm like, yes, I know fabs are really hard. I don't think they're easy."
+    },
+    {
+      "start": 2844.45,
+      "end": 2854.29,
+      "speaker_id": "unknown",
+      "text": "We do a lot of hard things. We didn't used to have car factories that we didn't used to have"
+    },
+    {
+      "start": 2855.41,
+      "end": 2863.25,
+      "speaker_id": "unknown",
+      "text": "battery cell factories, or lithium refineries, or mega pack factories, or these other things."
+    },
+    {
+      "start": 2863.25,
+      "end": 2875.65,
+      "speaker_id": "unknown",
+      "text": "So we figured it out. So I think if we don't do the Tesla tariff app, we're going to be limited by"
+    },
+    {
+      "start": 2876.61,
+      "end": 2884.13,
+      "speaker_id": "unknown",
+      "text": "supplier output of chips. And I think maybe memory is an even bigger"
+    },
+    {
+      "start": 2885.09,
+      "end": 2897.33,
+      "speaker_id": "unknown",
+      "text": "limited than AI logic. So for example, we have chip supply deals with TSMC in Arizona and"
+    },
+    {
+      "start": 2897.89,
+      "end": 2904.69,
+      "speaker_id": "unknown",
+      "text": "Samsung in Texas, but currently there are no advanced memory fabs at scale in the United States."
+    },
+    {
+      "start": 2904.69,
+      "end": 2912.45,
+      "speaker_id": "unknown",
+      "text": "They're literally zero. Hopefully, Micron will have something going in a few years."
+    },
+    {
+      "start": 2913.25,
+      "end": 2918.85,
+      "speaker_id": "unknown",
+      "text": "Because they're all headquartered in Idaho, where they make a lot of potato chips,"
+    },
+    {
+      "start": 2918.85,
+      "end": 2928.69,
+      "speaker_id": "unknown",
+      "text": "where they need to make computer chips too. So anyway, we're working with our strategic partners"
+    },
+    {
+      "start": 2928.69,
+      "end": 2937.73,
+      "speaker_id": "unknown",
+      "text": "on the chip front memory and logic. But I think we've got to also try our hand at building"
+    },
+    {
+      "start": 2938.69,
+      "end": 2947.09,
+      "speaker_id": "unknown",
+      "text": "a large scale fab that integrates logic memory and packaging. And if we don't do that,"
+    },
+    {
+      "start": 2947.09,
+      "end": 2951.41,
+      "speaker_id": "unknown",
+      "text": "we're just going to be fundamentally limited by supply chain, especially if there's some"
+    },
+    {
+      "start": 2953.17,
+      "end": 2957.09,
+      "speaker_id": "unknown",
+      "text": "in a worst case geopolitical situation, it would be quite a severe situation."
+    },
+    {
+      "start": 2957.17,
+      "end": 2963.49,
+      "speaker_id": "unknown",
+      "text": "So I think we would be quite frankly, it would be crazy not to try the tariff app."
+    },
+    {
+      "start": 2964.61,
+      "end": 2972.5,
+      "speaker_id": "unknown",
+      "text": "So yeah. We'll have a bigger announcement on this in the future."
+    },
+    {
+      "start": 2973.54,
+      "end": 2980.42,
+      "speaker_id": "unknown",
+      "text": "Awesome. With that, we're going to move on to analyst questions. The first analyst is"
+    },
+    {
+      "start": 2980.42,
+      "end": 2984.66,
+      "speaker_id": "unknown",
+      "text": "Emmanuel from Wolf Research. Emmanuel, please feel free to unmute yourself."
+    },
+    {
+      "start": 2989.34,
+      "end": 2992.14,
+      "speaker_id": "unknown",
+      "text": "Great. Thank you so much. It's Emmanuel Rosner from Wolf Research."
+    },
+    {
+      "start": 2992.78,
+      "end": 2999.74,
+      "speaker_id": "unknown",
+      "text": "My first question is on the CAPEX. You signal a pretty large increase to over 20 billion dollars"
+    },
+    {
+      "start": 2999.74,
+      "end": 3004.3,
+      "speaker_id": "unknown",
+      "text": "for this year. What's hoping to better understand where the investments are going?"
+    },
+    {
+      "start": 3004.3,
+      "end": 3009.5,
+      "speaker_id": "unknown",
+      "text": "Any way if to dimension for us, which of the product line or technologies account for the"
+    },
+    {
+      "start": 3009.5,
+      "end": 3016.14,
+      "speaker_id": "unknown",
+      "text": "bulk of the increase? And also, do you view this as like one time in nature in 2026? Or"
+    },
+    {
+      "start": 3016.86,
+      "end": 3022.62,
+      "speaker_id": "unknown",
+      "text": "I guess how much of this is an ongoing level of high spending for a number of years? And then just"
+    },
+    {
+      "start": 3022.62,
+      "end": 3027.42,
+      "speaker_id": "unknown",
+      "text": "finally still on that. With that level of spending, you're going to be burning cash."
+    },
+    {
+      "start": 3029.02,
+      "end": 3032.22,
+      "speaker_id": "unknown",
+      "text": "Should we think about the cash balance or any other way to finance this?"
+    },
+    {
+      "start": 3033.18,
+      "end": 3039.34,
+      "speaker_id": "unknown",
+      "text": "Yeah. So Emmanuel, I tried to put this in my opening remarks too, but I'll try and go a little"
+    },
+    {
+      "start": 3039.34,
+      "end": 3049.02,
+      "speaker_id": "unknown",
+      "text": "bit deeper. There's about six factories which we are starting production in this year. So there's a"
+    },
+    {
+      "start": 3049.02,
+      "end": 3058.3,
+      "speaker_id": "unknown",
+      "text": "lot of cash, CAPEX, which is going into that. Then as we are trying to scale optimus, we need"
+    },
+    {
+      "start": 3058.3,
+      "end": 3062.06,
+      "speaker_id": "unknown",
+      "text": "a lot more compute. So we're putting more money towards compute as well."
+    },
+    {
+      "start": 3062.86,
+      "end": 3070.3,
+      "speaker_id": "unknown",
+      "text": "And then for training. And then we're also going to be spending money to expand the capacity"
+    },
+    {
+      "start": 3071.02,
+      "end": 3081.98,
+      "speaker_id": "unknown",
+      "text": "at existing factories. On top of it, we're just keep in mind that none of these numbers,"
+    },
+    {
+      "start": 3081.98,
+      "end": 3089.66,
+      "speaker_id": "unknown",
+      "text": "which I shared of 20 billion factors in anything to do with the solar fab or the"
+    },
+    {
+      "start": 3090.62,
+      "end": 3096.22,
+      "speaker_id": "unknown",
+      "text": "semiconductor chip fab. Those would be, as Elon mentioned, would come later on."
+    },
+    {
+      "start": 3097.26,
+      "end": 3106.78,
+      "speaker_id": "unknown",
+      "text": "And you think your second part of your question was, is this one-off or would we expect more?"
+    },
+    {
+      "start": 3107.66,
+      "end": 3114.3,
+      "speaker_id": "unknown",
+      "text": "I think we're getting into this investment phase because we have big aspirations. And when"
+    },
+    {
+      "start": 3114.3,
+      "end": 3118.94,
+      "speaker_id": "unknown",
+      "text": "you look at it, some of these aspirations are, I call them as infrastructure play,"
+    },
+    {
+      "start": 3119.5,
+      "end": 3125.42,
+      "speaker_id": "unknown",
+      "text": "especially if you have to do a chip fab and we have to do a solar cell manufacturing fab,"
+    },
+    {
+      "start": 3125.42,
+      "end": 3132.22,
+      "speaker_id": "unknown",
+      "text": "those are infrastructure plays. And that funding takes a little bit longer."
+    },
+    {
+      "start": 3132.86,
+      "end": 3137.98,
+      "speaker_id": "unknown",
+      "text": "And you would be in an investment cycle for a little bit longer. Initially,"
+    },
+    {
+      "start": 3137.98,
+      "end": 3144.3,
+      "speaker_id": "unknown",
+      "text": "the third part of your question was, how are we going to fund it? Initially, obviously,"
+    },
+    {
+      "start": 3144.3,
+      "end": 3150.54,
+      "speaker_id": "unknown",
+      "text": "we have over 44 billion of cash and investments on the books. So we'll use our internal resources,"
+    },
+    {
+      "start": 3150.54,
+      "end": 3155.58,
+      "speaker_id": "unknown",
+      "text": "but there are ways where we can fund it, especially when we look at the robot taxi"
+    },
+    {
+      "start": 3155.58,
+      "end": 3165.58,
+      "speaker_id": "unknown",
+      "text": "fleet because anytime you have a consistent stream of cash flow, you can go and get money"
+    },
+    {
+      "start": 3165.58,
+      "end": 3172.06,
+      "speaker_id": "unknown",
+      "text": "from the banks. And we have had conversations with banks about it. And that is something,"
+    },
+    {
+      "start": 3172.06,
+      "end": 3175.34,
+      "speaker_id": "unknown",
+      "text": "how we're going to do it. And then on the infrastructure play side,"
+    },
+    {
+      "start": 3176.22,
+      "end": 3183.98,
+      "speaker_id": "unknown",
+      "text": "yeah, like I said, we don't have a number yet. But given that it's an infrastructure play,"
+    },
+    {
+      "start": 3183.98,
+      "end": 3189.74,
+      "speaker_id": "unknown",
+      "text": "it's a longer tail, we will have to look at a little bit more in terms of how we fund it,"
+    },
+    {
+      "start": 3190.7,
+      "end": 3200.98,
+      "speaker_id": "unknown",
+      "text": "whether it's through more debt or other needs. Great. Our next question comes from"
+    },
+    {
+      "start": 3200.98,
+      "end": 3205.06,
+      "speaker_id": "unknown",
+      "text": "Andrew from Morgan Stanley. Andrew, please feel free to unmute yourself."
+    },
+    {
+      "start": 3205.06,
+      "end": 3213.07,
+      "speaker_id": "unknown",
+      "text": "Thanks so much for taking the question. I just want to start on the DXAI investment that you"
+    },
+    {
+      "start": 3213.07,
+      "end": 3218.99,
+      "speaker_id": "unknown",
+      "text": "guys announced today. You talked about there being some collaboration between the company."
+    },
+    {
+      "start": 3218.99,
+      "end": 3224.51,
+      "speaker_id": "unknown",
+      "text": "So I'm just hoping to get more information or if you're hoping that you could shed more light on"
+    },
+    {
+      "start": 3224.51,
+      "end": 3231.15,
+      "speaker_id": "unknown",
+      "text": "what that looks like and maybe how the work XAI is doing can be leveraged at Tesla and vice versa."
+    },
+    {
+      "start": 3231.95,
+      "end": 3237.15,
+      "speaker_id": "unknown",
+      "text": "Yeah. I mean, if you looked at the disclosure, which we also put in there, we do talk about"
+    },
+    {
+      "start": 3237.15,
+      "end": 3245.39,
+      "speaker_id": "unknown",
+      "text": "this is literally a furtherance of our master plan four. And even today, if you look at Tesla"
+    },
+    {
+      "start": 3245.39,
+      "end": 3254.83,
+      "speaker_id": "unknown",
+      "text": "vehicles, we are using croc in there. And as we look at things, whether we can do it ourselves,"
+    },
+    {
+      "start": 3254.83,
+      "end": 3258.91,
+      "speaker_id": "unknown",
+      "text": "yes, there are a lot of things which we can do ourselves. But if there are things which"
+    },
+    {
+      "start": 3258.91,
+      "end": 3266.75,
+      "speaker_id": "unknown",
+      "text": "XAI can help accelerate our progress, then why should we not do that? And that is the reason"
+    },
+    {
+      "start": 3266.75,
+      "end": 3273.95,
+      "speaker_id": "unknown",
+      "text": "why we've gone ahead with such an investment because this is part of the strategic initiative"
+    },
+    {
+      "start": 3274.59,
+      "end": 3280.11,
+      "speaker_id": "unknown",
+      "text": "because as it is, if you remember, I talked about how many things which we are doing ourselves."
+    },
+    {
+      "start": 3280.83,
+      "end": 3285.71,
+      "speaker_id": "unknown",
+      "text": "If there are ways and means we can find efficient ways for others to help us"
+    },
+    {
+      "start": 3286.99,
+      "end": 3291.47,
+      "speaker_id": "unknown",
+      "text": "and XAI literally fits into that mold. So that's why we went ahead with it."
+    },
+    {
+      "start": 3293.39,
+      "end": 3298.67,
+      "speaker_id": "unknown",
+      "text": "We just had like a lot of investors ask us to do this. There was like a lot of"
+    },
+    {
+      "start": 3299.63,
+      "end": 3306.99,
+      "speaker_id": "unknown",
+      "text": "you know, investor or Tesla shareholders said like, we should invest in XAI. So that's like,"
+    },
+    {
+      "start": 3306.99,
+      "end": 3313.39,
+      "speaker_id": "unknown",
+      "text": "we're just doing what shareholders like ask us to do pretty much. But a croc"
+    },
+    {
+      "start": 3313.39,
+      "end": 3320.27,
+      "speaker_id": "unknown",
+      "text": "will be very helpful in say maximizing the efficiency of the management of a large autonomous"
+    },
+    {
+      "start": 3320.27,
+      "end": 3325.71,
+      "speaker_id": "unknown",
+      "text": "fleet. So I mean, if you've got an autonomous fleet that's, you know, in the future,"
+    },
+    {
+      "start": 3326.43,
+      "end": 3331.79,
+      "speaker_id": "unknown",
+      "text": "10 million vehicles or tens of millions of vehicles, then optimizing the efficient use of that fleet"
+    },
+    {
+      "start": 3331.79,
+      "end": 3340.03,
+      "speaker_id": "unknown",
+      "text": "croc will be, I think, way better than any heuristic solution, or sort of manually managed"
+    },
+    {
+      "start": 3340.03,
+      "end": 3347.23,
+      "speaker_id": "unknown",
+      "text": "solution. And if you say you're managing, say, a large team of optimist robots to"
+    },
+    {
+      "start": 3347.23,
+      "end": 3352.99,
+      "speaker_id": "unknown",
+      "text": "build a factory or build a refiner, you know, and say a rare hypothetical like a hypothetical"
+    },
+    {
+      "start": 3352.99,
+      "end": 3360.59,
+      "speaker_id": "unknown",
+      "text": "example, a rare earth or refinery, which we do desperately need in America,"
+    },
+    {
+      "start": 3362.99,
+      "end": 3370.99,
+      "speaker_id": "unknown",
+      "text": "then you say like what's going to organize the optimist robots to build that or refinery"
+    },
+    {
+      "start": 3371.79,
+      "end": 3376.51,
+      "speaker_id": "unknown",
+      "text": "that would, you know, you kind of need an orchestra conductor. And so then croc would be"
+    },
+    {
+      "start": 3377.31,
+      "end": 3380.19,
+      "speaker_id": "unknown",
+      "text": "kind of the orchestra conductor for the optimist robots to build the"
+    },
+    {
+      "start": 3381.15,
+      "end": 3385.15,
+      "speaker_id": "unknown",
+      "text": "hypothetically and it might not be hypothetical in the future. I'm just saying it's not"
+    },
+    {
+      "start": 3385.15,
+      "end": 3390.99,
+      "speaker_id": "unknown",
+      "text": "currently on our plans. But, you know, we do we do need a lot more"
+    },
+    {
+      "start": 3391.95,
+      "end": 3398.43,
+      "speaker_id": "unknown",
+      "text": "or refining capacity in the US. So then what's going to manage they say let's say a thousand"
+    },
+    {
+      "start": 3398.43,
+      "end": 3417.38,
+      "speaker_id": "unknown",
+      "text": "optimist robots to do. You're on mute right now. So I'm not sure if you're trying to ask a"
+    },
+    {
+      "start": 3417.38,
+      "end": 3426.93,
+      "speaker_id": "unknown",
+      "text": "follow up question. Ready. We're going to move on to the next question, which is coming from"
+    },
+    {
+      "start": 3426.93,
+      "end": 3440.93,
+      "speaker_id": "unknown",
+      "text": "Dan Levi at Barclays. Dan, please feel free. Great. Great. Thank you. Elon, you talked about"
+    },
+    {
+      "start": 3440.93,
+      "end": 3447.73,
+      "speaker_id": "unknown",
+      "text": "some of the constraints on memory. Given the very tight supply, are there any near term"
+    },
+    {
+      "start": 3447.73,
+      "end": 3453.97,
+      "speaker_id": "unknown",
+      "text": "constraints on procuring memory? And if there are, to what extent could you look at modifying"
+    },
+    {
+      "start": 3453.97,
+      "end": 3458.85,
+      "speaker_id": "unknown",
+      "text": "the functionality in the vehicle similar to what you did in 21 when we saw shortages on"
+    },
+    {
+      "start": 3458.85,
+      "end": 3462.85,
+      "speaker_id": "unknown",
+      "text": "MCUs and maybe how are you thinking about bridging in the next few years?"
+    },
+    {
+      "start": 3464.61,
+      "end": 3470.21,
+      "speaker_id": "unknown",
+      "text": "Well, the Tesla AI is very compute efficient and very memory efficient."
+    },
+    {
+      "start": 3471.25,
+      "end": 3475.73,
+      "speaker_id": "unknown",
+      "text": "You know, so I think one of the metrics one should consider for any given AI model is"
+    },
+    {
+      "start": 3476.85,
+      "end": 3482.53,
+      "speaker_id": "unknown",
+      "text": "the intelligence per gigabyte. Especially when you're constrained on RAM, having"
+    },
+    {
+      "start": 3483.49,
+      "end": 3489.57,
+      "speaker_id": "unknown",
+      "text": "an AI that has very high intelligence density per gigabyte. So you can say like what like"
+    },
+    {
+      "start": 3489.57,
+      "end": 3492.45,
+      "speaker_id": "unknown",
+      "text": "for a given number of gigabytes, how much functionality can you get out of it?"
+    },
+    {
+      "start": 3493.49,
+      "end": 3499.25,
+      "speaker_id": "unknown",
+      "text": "I actually think Tesla is ahead of the rest of the world in intelligence density of AI by"
+    },
+    {
+      "start": 3501.33,
+      "end": 3505.25,
+      "speaker_id": "unknown",
+      "text": "an order of magnitude or more. Like this is going to sound like a pretty bold statement,"
+    },
+    {
+      "start": 3505.25,
+      "end": 3512.45,
+      "speaker_id": "unknown",
+      "text": "but I kind of know what the, you know, what the intelligence efficiency of the big models are"
+    },
+    {
+      "start": 3512.45,
+      "end": 3518.77,
+      "speaker_id": "unknown",
+      "text": "like Gronk and like the honest, and you know, bunch of the other models. And Tesla's AI is like,"
+    },
+    {
+      "start": 3519.33,
+      "end": 3526.29,
+      "speaker_id": "unknown",
+      "text": "in terms of its memory efficiency, more than an order of magnitude better. So"
+    },
+    {
+      "start": 3530.94,
+      "end": 3536.14,
+      "speaker_id": "unknown",
+      "text": "that puts us in a pretty good position actually for scaling. And we actually"
+    },
+    {
+      "start": 3537.02,
+      "end": 3545.18,
+      "speaker_id": "unknown",
+      "text": "we do think that there's, we do have a solution for logic and memory for, let's say,"
+    },
+    {
+      "start": 3546.14,
+      "end": 3553.5,
+      "speaker_id": "unknown",
+      "text": "the next property three years. But if you start going beyond three years, we look at the scaling"
+    },
+    {
+      "start": 3553.5,
+      "end": 3558.78,
+      "speaker_id": "unknown",
+      "text": "plans and how many fabs are getting built. And especially if you factor in geopolitical"
+    },
+    {
+      "start": 3558.78,
+      "end": 3566.62,
+      "speaker_id": "unknown",
+      "text": "uncertainty, you know, there's always there's always risk that maybe those chips don't arrive"
+    },
+    {
+      "start": 3566.62,
+      "end": 3573.26,
+      "speaker_id": "unknown",
+      "text": "that people were expecting to arrive. So that's that's why I think we need to have more"
+    },
+    {
+      "start": 3573.26,
+      "end": 3580.14,
+      "speaker_id": "unknown",
+      "text": "fab capacity in the US, just in case, you know, chips don't stop arriving for any reason."
+    },
+    {
+      "start": 3581.02,
+      "end": 3587.5,
+      "speaker_id": "unknown",
+      "text": "But you know, this is this is really existential for Tesla, because if"
+    },
+    {
+      "start": 3588.38,
+      "end": 3592.62,
+      "speaker_id": "unknown",
+      "text": "you know, Optimus is completely useless without an AI chip, it's not like, you know,"
+    },
+    {
+      "start": 3592.62,
+      "end": 3597.18,
+      "speaker_id": "unknown",
+      "text": "at least the cars we can put steering wheels and pedals in or retrofit them if need be. But"
+    },
+    {
+      "start": 3598.94,
+      "end": 3603.18,
+      "speaker_id": "unknown",
+      "text": "Optimus is just a mannequin without, you know, it's like the 10 man or whatever,"
+    },
+    {
+      "start": 3603.74,
+      "end": 3610.3,
+      "speaker_id": "unknown",
+      "text": "from the Wizard of Oz, but even worse, these 10 man could walk. Optimus won't even be able to"
+    },
+    {
+      "start": 3610.3,
+      "end": 3617.98,
+      "speaker_id": "unknown",
+      "text": "just sit there without an AI chip. So we've got a good solution for a significant scale through,"
+    },
+    {
+      "start": 3617.98,
+      "end": 3626.62,
+      "speaker_id": "unknown",
+      "text": "you know, for the next roughly three years. Beyond that, we will be supplier limited. And so"
+    },
+    {
+      "start": 3626.62,
+      "end": 3634.02,
+      "speaker_id": "unknown",
+      "text": "we've got to figure out some game plan to not be supplier limited. Great. Our next question"
+    },
+    {
+      "start": 3634.02,
+      "end": 3638.58,
+      "speaker_id": "unknown",
+      "text": "is going to come from George. I can't accord George, please feel free to unmute yourself."
+    },
+    {
+      "start": 3640.62,
+      "end": 3645.9,
+      "speaker_id": "unknown",
+      "text": "Hi, everyone. Thank you for taking my question. So you're going to serve the startups,"
+    },
+    {
+      "start": 3645.9,
+      "end": 3651.34,
+      "speaker_id": "unknown",
+      "text": "particularly from China entering the humanoid market and wondering what the long term"
+    },
+    {
+      "start": 3651.34,
+      "end": 3657.66,
+      "speaker_id": "unknown",
+      "text": "competitive advantages that keep Tesla ahead are and how based on what you've seen will"
+    },
+    {
+      "start": 3657.66,
+      "end": 3661.02,
+      "speaker_id": "unknown",
+      "text": "Optimus fundamentally differ from these competitors. Thank you."
+    },
+    {
+      "start": 3664.67,
+      "end": 3670.11,
+      "speaker_id": "unknown",
+      "text": "Well, I do think that the by far the biggest competition for humanoid robots will be for China."
+    },
+    {
+      "start": 3671.47,
+      "end": 3673.95,
+      "speaker_id": "unknown",
+      "text": "China is incredibly good at scaling, manufacturing,"
+    },
+    {
+      "start": 3675.79,
+      "end": 3680.35,
+      "speaker_id": "unknown",
+      "text": "actually quite good at AI, as you can see from, you know, the open source,"
+    },
+    {
+      "start": 3680.35,
+      "end": 3683.71,
+      "speaker_id": "unknown",
+      "text": "or not the open source, but the sort of, I guess some of them are open, actually."
+    },
+    {
+      "start": 3684.67,
+      "end": 3690.75,
+      "speaker_id": "unknown",
+      "text": "But basically, the models that China is distributing for free are actually quite"
+    },
+    {
+      "start": 3690.83,
+      "end": 3694.83,
+      "speaker_id": "unknown",
+      "text": "good and they keep getting better. So China is very good at AI, very good at manufacturing,"
+    },
+    {
+      "start": 3696.27,
+      "end": 3700.43,
+      "speaker_id": "unknown",
+      "text": "and will definitely be the toughest competition for Tesla."
+    },
+    {
+      "start": 3702.19,
+      "end": 3708.19,
+      "speaker_id": "unknown",
+      "text": "To the best of our knowledge, we don't see any significant competitors outside of China."
+    },
+    {
+      "start": 3710.11,
+      "end": 3715.79,
+      "speaker_id": "unknown",
+      "text": "But China will definitely be tough competition. There's no two ways about it."
+    },
+    {
+      "start": 3716.59,
+      "end": 3725.39,
+      "speaker_id": "unknown",
+      "text": "So I always think like people sort of outside of China kind of underestimate China."
+    },
+    {
+      "start": 3727.39,
+      "end": 3738.27,
+      "speaker_id": "unknown",
+      "text": "China is an ass kicker next level. So I guess we're going to build, we think Optimus will be"
+    },
+    {
+      "start": 3738.99,
+      "end": 3744.11,
+      "speaker_id": "unknown",
+      "text": "much more capable than any robot that we are aware of under development in China."
+    },
+    {
+      "start": 3746.59,
+      "end": 3751.71,
+      "speaker_id": "unknown",
+      "text": "So we think we'll be ahead in terms of the real world intelligence,"
+    },
+    {
+      "start": 3753.23,
+      "end": 3760.91,
+      "speaker_id": "unknown",
+      "text": "the electromechanical dexterity, especially the hand design, which is by far the hottest thing"
+    },
+    {
+      "start": 3760.91,
+      "end": 3766.59,
+      "speaker_id": "unknown",
+      "text": "in the robot. And in fact, I tell this, there's really three hard things about"
+    },
+    {
+      "start": 3767.55,
+      "end": 3776.67,
+      "speaker_id": "unknown",
+      "text": "humanoid robots, building an incredible hand that has the same degrees of freedom and dexterity as a"
+    },
+    {
+      "start": 3776.67,
+      "end": 3784.11,
+      "speaker_id": "unknown",
+      "text": "human hand is an incredibly difficult engineering challenge. Then there's the real world AI"
+    },
+    {
+      "start": 3784.83,
+      "end": 3792.19,
+      "speaker_id": "unknown",
+      "text": "and scaling production. Those are the three hardest problems by far for humanoid robots."
+    },
+    {
+      "start": 3793.15,
+      "end": 3798.83,
+      "speaker_id": "unknown",
+      "text": "And I think we're tells us it's the only company that actually has all three of those components."
+    },
+    {
+      "start": 3803.44,
+      "end": 3809.04,
+      "speaker_id": "unknown",
+      "text": "Great. And our last question is going to come from Colin at Oppenheimer. Colin,"
+    },
+    {
+      "start": 3809.04,
+      "end": 3815.65,
+      "speaker_id": "unknown",
+      "text": "please feel free to unmute yourself. Thanks so much. You talked a lot about the CapEx"
+    },
+    {
+      "start": 3815.65,
+      "end": 3820.53,
+      "speaker_id": "unknown",
+      "text": "spend, but this is an incredibly ambitious technology development program that you're"
+    },
+    {
+      "start": 3820.53,
+      "end": 3824.85,
+      "speaker_id": "unknown",
+      "text": "talking about. Can you talk a little bit about the R&D spend and how you're thinking about"
+    },
+    {
+      "start": 3824.85,
+      "end": 3829.65,
+      "speaker_id": "unknown",
+      "text": "the synergies of the different components, particularly on the hardware side. If you think"
+    },
+    {
+      "start": 3829.65,
+      "end": 3835.33,
+      "speaker_id": "unknown",
+      "text": "about batteries into chips and into memory and the efficiency of the system and what sort of"
+    },
+    {
+      "start": 3835.33,
+      "end": 3840.53,
+      "speaker_id": "unknown",
+      "text": "advantages you think you'll end up getting out of some of these purpose built devices that"
+    },
+    {
+      "start": 3840.53,
+      "end": 3849.54,
+      "speaker_id": "unknown",
+      "text": "you'll end up integrating into multiple end markets. Well, really all we're trying to do"
+    },
+    {
+      "start": 3849.54,
+      "end": 3857.06,
+      "speaker_id": "unknown",
+      "text": "is make sure that we can scale to very high volume with autonomous vehicles with"
+    },
+    {
+      "start": 3857.14,
+      "end": 3869.22,
+      "speaker_id": "unknown",
+      "text": "humanoid robots and that we address geopolitical risk, which I think,"
+    },
+    {
+      "start": 3872.74,
+      "end": 3876.66,
+      "speaker_id": "unknown",
+      "text": "there's so many companies out there that are asleep at the switch with regard to geopolitical"
+    },
+    {
+      "start": 3876.66,
+      "end": 3881.62,
+      "speaker_id": "unknown",
+      "text": "risk. Or they just have their head in the sand and hope nothing bad will happen."
+    },
+    {
+      "start": 3882.5,
+      "end": 3889.14,
+      "speaker_id": "unknown",
+      "text": "I'm way more paranoid than that. I always think of Andy Grove's famous statement,"
+    },
+    {
+      "start": 3889.14,
+      "end": 3893.94,
+      "speaker_id": "unknown",
+      "text": "only the paranoid survive. And why did he come up with that statement at Intel?"
+    },
+    {
+      "start": 3897.06,
+      "end": 3906.18,
+      "speaker_id": "unknown",
+      "text": "Let's think. So I think there's a lot of wisdom in that statement. So we're going to be paranoid"
+    },
+    {
+      "start": 3907.14,
+      "end": 3914.5,
+      "speaker_id": "unknown",
+      "text": "and make sure that we can continue to build batteries and robots and AI chips,"
+    },
+    {
+      "start": 3914.5,
+      "end": 3921.3,
+      "speaker_id": "unknown",
+      "text": "no matter what happens. And companies that don't do that, a bunch of them will cease to exist."
+    },
+    {
+      "start": 3922.74,
+      "end": 3927.94,
+      "speaker_id": "unknown",
+      "text": "Yeah. I mean, remember, all this comes out of necessity. It's not that we want to do it."
+    },
+    {
+      "start": 3927.94,
+      "end": 3934.02,
+      "speaker_id": "unknown",
+      "text": "It's just we have no choice. Yeah. I mean, we built the most advanced lithium refinery in the"
+    },
+    {
+      "start": 3934.02,
+      "end": 3939.06,
+      "speaker_id": "unknown",
+      "text": "world. By the way, it's not just like a lithium refinery in Corpus Christi. It's not just a copy"
+    },
+    {
+      "start": 3939.06,
+      "end": 3943.38,
+      "speaker_id": "unknown",
+      "text": "of what others have done. It's an entirely new process that is fundamentally more efficient and"
+    },
+    {
+      "start": 3943.38,
+      "end": 3947.7,
+      "speaker_id": "unknown",
+      "text": "more advanced than anything else in the world. The same is true of our cathode refinery here in"
+    },
+    {
+      "start": 3947.7,
+      "end": 3956.82,
+      "speaker_id": "unknown",
+      "text": "Austin. And we wish others would build this. Can other people please, the love of God,"
+    },
+    {
+      "start": 3957.86,
+      "end": 3962.82,
+      "speaker_id": "unknown",
+      "text": "the name of all that is holy, and others please build this stuff. It's not the first time"
+    },
+    {
+      "start": 3962.82,
+      "end": 3967.62,
+      "speaker_id": "unknown",
+      "text": "you got it. Exactly. I mean, this is not the first time we've said something like this."
+    },
+    {
+      "start": 3967.62,
+      "end": 3972.5,
+      "speaker_id": "unknown",
+      "text": "Like, why do we have to build these things? Why can others not also please,"
+    },
+    {
+      "start": 3972.5,
+      "end": 3977.14,
+      "speaker_id": "unknown",
+      "text": "can someone else build these things? I mean, this is very hard to build these things."
+    },
+    {
+      "start": 3979.06,
+      "end": 3984.34,
+      "speaker_id": "unknown",
+      "text": "And we build them out of desperation, not for me, not because nobody else is building"
+    },
+    {
+      "start": 3984.34,
+      "end": 3990.34,
+      "speaker_id": "unknown",
+      "text": "lithium refineries and cathode refineries. You know, we're pretty much the not just"
+    },
+    {
+      "start": 3990.34,
+      "end": 3994.66,
+      "speaker_id": "unknown",
+      "text": "the largest, but also the only lithium refinery and cathode refinery in America."
+    },
+    {
+      "start": 3999.7,
+      "end": 4007.31,
+      "speaker_id": "unknown",
+      "text": "So we're making moves to make sure that no matter what happens, Tesla will prosper."
+    },
+    {
+      "start": 4010.13,
+      "end": 4014.13,
+      "speaker_id": "unknown",
+      "text": "Great. Unfortunately, that's all the time we have for Q&A today. We really appreciate"
+    },
+    {
+      "start": 4014.13,
+      "end": 4017.17,
+      "speaker_id": "unknown",
+      "text": "everyone's questions. And we look forward to talking to you next quarter. Thank you very"
+    },
+    {
+      "start": 4017.17,
+      "end": 4020.48,
+      "speaker_id": "unknown",
+      "text": "much and goodbye. All right, cool."
+    }
+  ],
+  "text": "Good afternoon, everyone, and welcome to Tesla's fourth quarter 2025 Q&A webcast. My name is Travis Axrod, head of investor relations, and I'm joined today by Elon Musk, Vibhav Dineja, and a number of other executives. Our Q4 results were announced at about 3 p.m. central time in the Update Deck we published at the same link as his webcast. During this call, we will discuss our business outlook and make forward-looking statements. These comments are based on our predictions and expectations as of today. Actual events or results could differ materially due to a number of risks and uncertainties, including those mentioned in our most recent filings with the SEC. During the question and answer portion of today's call, please limit yourself to one question and one follow-up. Please use the raise hand button to join the question queue. Before we jump into Q&A, Elon has some opening remarks. Elon? Thanks, Travis. We've updated the Tesla mission to Amazing Abundance, and this is intended to send a message of optimism about the future. We're most likely headed to an exciting, amazing era of abundance. I think with the continue growth of AI and robotics, I think we're headed to a future of universal high income. Not universal basic income, but universal high income. There's going to be a lot of change along the way, but that is what I see as the most likely outcome. It makes sense to update Tesla's mission to reflect that goal. Obviously along that way, we're going to keep improving safety, driving down the cost of goods, and getting people access to anything they need without compromise, and still making sure that the environment is great, nature is great, and people can have whatever they want, which seems like probably the best future. I'm open to other ideas, but that sounds like if you could say what is the best future you could possibly imagine, I guess it would be that everyone can have whatever they want, including amazing medical care, but we still keep the beauty of nature and an earth. I think that's probably the best outcome. We're seeing obviously the first steps along that way this year for Tesla, first major steps as we increase vehicle autonomy and begin to produce optimist robots at scale. We're making very, very big investments, so this is going to be a very big capex year as Bible will get into. That is deliberate, because we're making big investments for an epic future. I think all these investments make a lot of sense. We'll continue to make sure that when we do spend capital, to spend very efficiently, but it's a lot of things. Major investments in batteries and the entire supply chain of batteries. We're also going to be significant manufacturers of solar cells and we're making massive investments in AI chips. I think these all make a ton of strategic sense. Then I guess I have one, it's not exactly bad news, but it's time to basically bring the Model S and X programs to an end with an honorable discharge, because we're really moving into a future that is based on autonomy. If you're interested in buying a Model S and X, now would be the time to order it, because we expect to wind down S and X production next quarter and basically stop production of Model S and X next quarter. We'll obviously continue to support the Model S and X programs for as long as people have the vehicles, but we're going to take the Model S and X production space in our Fremont factory and convert that into an Optimus factory with a long-term goal of having a million units a year of Optimus robots in the current SX space in Fremont. That is slightly sad, but it is time to bring the SX programs to an end and shift really, it's part of our overall shift to an autonomous future. As my profile picture on X said for a few months there, the future is autonomous. So let's say with respect to full-soft driving and robo-taxi, people are obviously falling with very close tension, the progress of FSC, and you can experience it for yourself. If you've got a Tesla, you can notice with every software update, the car gets better and better at autonomy. We're able to do our first rides with no safety monitor in the car in Austin. These are paid rides, so these are just randomly selected paid rides with no safety monitor. I think maybe yesterday or so we actually don't even have a chase car or anything like that, so these are just cars with no people in them and no one's following the car in Austin. We obviously are being very cautious about this because we want to have no injuries or serious accidents along the way, so I think it makes sense to be very cautious, but you'll see the amount of autonomy increase dramatically, I think, every month, essentially. Then there will also be an opportunity, something we've talked about for a long time, for existing owners of Tesla to add or subtract their cars to the fleet, kind of like how Airbnb works, where you can add or subtract your house to the Airbnb inventory. I think probably the value of the Tesla, the sort of partial people adding or subtracting their cars to the Tesla autonomous fleet is probably a little underweighted by a lot of people because we've got millions of cars with AI4 that can do this. So I think it will provide an opportunity for a lot of customers to earn more by lending their car to the fleet than their lease cost to Tesla, which is kind of like you get in that scenario, you basically get paid to own a Tesla. It's quite a good scenario and we expect to have fully autonomous vehicles in probably, I don't know, somewhere between a quarter and half of the United States by the end of the year, pending regulatory approval. A big factor would be if there's some kind of federal preemption for autonomous vehicles. In the absence of that, you kind of have to go on a city by city or state by state basis. But nonetheless, even if it is city by city, state by state, we expect to be in, I don't know, dozens of major cities by the end of the year. With respect to energy, the Tesla energy team has done incredible work and the growth rate on that is continuing to be very strong. And we're building more manufacturing capacity and expect that, yeah, and energy will have very high growth for really as far into the future as we can imagine. The solar opportunity is underestimated. We think the best way to add significant capability to the grid is or known to the grid, let's say it's powering AI data centers, is solar and batteries on earth and solar in space. So that's why we're going to work towards getting 100 gigawatts a year of solar cell production integrating across the entire supply chain from raw materials all the way to finished solar panels. Maybe a bit more about Optimus. We'll probably unveil Optimus 3 in a few months. And I think it's going to be quite surprising to people. It's an incredibly capable robot. And as I mentioned, we are replacing the SX line in Fremont with a million unit per year line of Optimus. Now because it is a completely new supply chain, there's really nothing from the existing supply chains that exist in Optimus. Everything is designed from physics first principles. So that means the normal S curve of manufacturing ramp will be longer for Optimus than it is for products that have at least some portion of an existing supply chain. Like when everything's new, the production rate will be proportionate to the least lucky, least confident part of the entire supply chain. And if there's 10,000 things that need to go right, it only takes one to be slowed to lag that. So it will be sort of a stretched out S curve, but I'm confident that we'll get to a million units a year in Fremont of Optimus 3. And this Optimus 3 really will be a general purpose robot that can learn by observing human behavior so you can demonstrate a task or literally verbally describe a task or show it a task, even show it a video, and it will be able to do that task. So it's going to be a very capable robot. I think long term Optimus will have a very significant impact on the US GDP, like it will actually move the needle on US GDP significantly. So in conclusion, there's still obviously many who doubt our ambitions for creating amazing abundance, but we're confident it can be done and that we're making the right moves technologically to ensure that it does. And Tesla's obviously never been a company to shy away from solving some of the hardest problems. I think that's kind of how you build value in a company is you solve hard problems. So I don't know how you create value by solving easy problems. So there's a lot of hard problems that the Tesla team is going to solve, but it's an incredibly talented, hardworking team. And I'd like to thank actually everyone at Tesla for their incredible hard work. And it's an honor to work with such a talented group. So thank you to everyone who is supporting this mission. The future is more exciting than you can imagine. Fantastic. Thank you so much, Elon. And next we have some remarks from Febov. Go ahead. Thanks Travis. So Q425 was an interesting quarter in a couple of respects. On the autos front, while in Q3 we saw a surge in US demand before the IRA consumer credit cliff, pulling in some demand from Q4. In other parts of the world, we saw increased in demand, leading to record deliveries in smaller countries like Malaysia, Norway, Poland, Saudi Arabia and Taiwan, while continued strength in the rest of APEC and AMIA. We therefore ended 2025 with a bigger backlog than in recent years. Note that none of these countries have the latest version of FSD supervised available yet. On the storage front, we had yet another record in terms of deployments. I would like to thank our customers and Tesla in continuing this momentum. On the automotive margins, excluding credits improved sequentially from 15.4 to 17.9%. Automotive gross profit was flat sequentially despite 16% lower deliveries primarily due to regional mix as we had proportionately more deliveries in APEC and AMIA. As we look to 2026, with the progress that has been made with autonomy, our focus is on ramping production at all our factories. Our biggest constraint globally continues to be on the battery pack front. While our teams have been creative in trying to resolve the situation by now putting 4680 cells in non-structural packs, we continue to iterate improving things from here on. FSD adoption continued to improve in the quarter reaching nearly 1.1 million paid customers globally. Of these, nearly 70% were upfront purchases. It is important to note that beginning this quarter, we are transitioning fully to a subscription-based model for FSD. Therefore, net additions to this figure will primarily be via subscription model and in the short term, will impact automotive margins. On the energy front, we achieved yet another record in terms of gross profit for the quarter and ended the year with nearly 12.8 billion in revenue, a 26.6% year-over-year growth. This was the result of higher deployments in all regions and continued strength and demand for both Megapack and Powerwall. As we look at 2026, our backlog remains strong, well diversified globally, and we expect increasing deployments with the launch of Megapack 3 and Megablock. However, we expect margin compression from the increased low-cost competition impacts to market from policy uncertainty and the cost of tariffs. Services and others margin declined from 10.5% to 8.8% primarily from higher employee-related costs for service centers as we start preparing for the ramp in activity from the growth in the fleet size. We did see an improvement in margin from our supercharging business, which is included within services and other. Additionally, note that our robot-axi business related costs while not material are also included within this. Given that we are still in the early phase of our fleet deployment and are still doing a lot of validation testing, the revenue and cost per mile metrics are not meaningful to discuss at the moment. Then on total gross margin front, we ended the quarter with over 20.1%, something which we haven't achieved for over the last two years. This improvement came despite the impact of lower fixed-cost absorption and the impact of tariffs, which were in excess of 500 million in Q4. Operating expenses increased sequentially primarily from increased stock-based compensation for employees and as we started recording charges for one operational milestone under our 2025 CA Performance Award that was deemed to be probable over the water. Additionally, our spend on AI-related initiatives and new products like CyberCab, Semi, Optimus, and Megaparack, etc. continues to be at elevated levels and we expect this trend to continue for the full year 2026. Net income was negatively impacted from mark-to-market charges on a Bitcoin holding, which depreciated 23% as compared to the last quarter and the impact of unfavorable impact of FX, primarily from our large intercom newborns. On the free cash flow front, we ended up at 1.4 billion. We did end up capex being slightly below our previous guidance of 9 billion, but like as Elon already mentioned, this year is going to be a huge investment year from a capex perspective. At the moment, we are expecting that capex would be in excess of 20 billion. We will be paying for six factories, namely the Refinery, LFP factories, CyberCab, Semi, a new mega factory, the Optimus factory. On top of it, we will also be spending money for building our AI compute infrastructure and we will continue investing in our existing factories to build more capacity. And then also the related infrastructure along with it. And we'll also further expand our fleet of Robotaxi and Optimus. While this may seem a lot, we believe this is the right strategy to position the company for the next era. And we'll make such investments, as Elon mentioned, in a very capital-efficient manner. Note that this does not include potential investments in solar cell manufacturing or our tariff fab, as we're still in early phase and we plan to provide an update in future quarters. We're starting not the next chapter, but a new book on the progression of this company. 2026 year would be when all of this began. While at times it feels daunting, it is going to be the most exciting change in Tesla's history. And we could not have even dreamed of embarking on this journey without the support of our customers and our investors. Thanks for, again, showing the confidence in us and let's get ready for a future of amazing abundance. Thanks. Great. Thank you very much, Vebov. Now we're going to head over to investor questions. As always, we will start with questions from say.com. The first question is, today there are approximately 90 million cars sold globally each year. Does Tesla have a view, based on its robotaxi ambition, what this number will be in five or 10 years? And how does this impact Tesla's EV strategy to have more models? Yeah, thanks Travis. As Elon said, the future is autonomous and obviously autonomy and cybercab are going to change the global market size and mix quite significantly. I think that's quite obvious. You know, general transportation is going to be better served by autonomy as it will be safer and cheaper. And over 90% of vehicle miles traveled are with two or less passengers now, which is why we designed cybercab that way. In this new autonomous market, we at Tesla have the advantage of efficiency, cost, and manufacturing at scale that really no one else has. And we've built that over the last decades. And we believe that that segment that we are creating will grow a million zero per year. Just to add to what Lars said there, the point that Lars made, which is that 90% of miles driven are with one or two passengers or one or two occupants, essentially, is very important one. Because that implies that the cybercab, which is a dedicated two seater or dedicated robotaxi, it's a little confusing with the terms robotaxi and cybercab. Sorry about the confusion. And in fact, in some states, we're not allowed to use the word cab or taxi. So it's going to get even more strange. It's going to be like cyber vehicle or something, cybercar. But the cybercab, which is a specific vehicle model that we're making, does not have a steering wheel or pedals. So this is clearly, you know, there's no, you know, there's no fullback mechanism here. It's like this car either drives itself or it does not drive. And we expect to start production in April. As always, it's an S curve of the production rate is an S curve. So it starts off very slowly and then grows exponentially. Then you hit the linear and then ultimately, you know, it asymptotes at what your target volume is. So we would expect over time to make far more cybercabs than all of our other vehicles combined. Given that 90% of distance driven or distance being, distance traveled exactly no longer driving, is one or two people. I think it's like 80% is just one. So it would mean that long term cybercab would make several times more cybercabs per year than all of our other vehicles combined. Great. Thank you so much. The next question, a bit related. Are there still plans to launch new models to address different price segments and vehicle types, which could materially expand the TAM for Tesla? Yeah, to further on what we were just talking about, we've launched our least expensive models ever over the last few months and are continually expand those models globally. And over the last decade, we have continually brought down the cost of our vehicles without sacrificing range performance or premuteness. And we'll continue to do that, as Vaibhav said, investing in our factories. But these are all trade-offs of where we spend our time or money. And to Elon's point just now, with cybercab coming, we're aiming to bring that Tesla premium ride experience to our largest market yet. That could be five or 10 times our current levels of production. This new autonomous market, you have to start thinking about us as moving to providing transportation as a service more than the total addressable market for the purchase vehicles alone. And of course, we do have plans to have robotaxies in various shapes and sizes, but obviously cybercab will be the grand majority of that volume. Yeah, the vast majority of miles traveled will be autonomous in the future. You know, I would say probably less than, I'm just guessing, but probably less than five percent of miles driven will be where somebody's actually driving the car themselves in the future, maybe as low as one percent. Great. The next question is, historically, Tesla has spoken about gross margin per model. Are there standalone gross margin targets for the current models, excluding the benefits for FSD sales? You know, we've talked about this with the previous two questions, but transportation, as we know, is changing. And I think we cannot keep applying the same framework from a car sales model to the future, what we are trying to do. So it has to be looked at it more holistically. In autonomy, software will be the driver for growth from now. And as we aim to maximize the global feed, we've been laser focused on cogs from our side to make sure, because that is something which we manage. So we will keep focusing on that. But I think we need to look at it from a different dimension. Yeah, like this cybercab that is the whole design of cybercab was to optimize the fully considered cost per mile of autonomous driving. And it's a different design problem than if you're trying to design cars for people who will be driving versus being driven. And so cybercab is, like I said, super optimized for minimum cost per mile and also for a much higher duty cycle. So we would expect cybercab to be used probably 50 or 60 hours a week, instead of the 10 or 11 hours a week that a driven vehicle is used. So typically people will drive their car for an hour and a half a day on average, so it's like 10 hours per week out of 168. But I think an autonomous vehicle is likely to be used probably five times as often, which means that you need to design the vehicle for a much more wear and tear per unit time and much more resilient. It's more like a commercial truck that's in continuous operation or close to continuous operation is how you design an autonomous vehicle. And so we will have larger vehicles in the cybercab in the future that are designed for full autonomy. And we've actually shown pictures of this and in fact have shown prototypes. So this is not exactly a secret. In fact, we've given people rides in them. So we're not keeping this hiding this light under a bushel here. It's like we're literally saying what we're going to do and have said we're going to do for a while. So I think long term we would really the only vehicles that we'll make will be autonomous vehicles, with the exception of the next generation Roadster, which we're hoping to debut in April. Hopefully. It's going to be something out of this world. Fantastic. The next question we'd unfortunately have to skip because it's not related to Tesla. And we would like to remind folks who use the SAE platform to please focus these questions on Tesla. So with that in mind, we're going to move on to the next question, which is what is the current bottleneck to increase the robot taxi deployment and personal use unsupervised FSD? The safety and performance of the most recent models. Is it the safety and performance of the most recent models or is it people to monitor the robot taxis in car or remotely? Or is there some other blocker? I don't know, Shilke, if you want to kick off on this one. Yeah, we have scaled the robot taxi service that's available to customers over the last year in order to just learn these scaling problems without having to wait for the unsupervised. 2 goes 1. It's like learn as much as possible from the fleet with the safety monitors. And secondly, we laser focus for the engineering team to solve the unsupervised FSD problem. I think we did both. By the end of last year, we had a long tail of issues that we were able to churn through. And then in the last couple of weeks, we had started our unsupervised robot taxi service to public customers in Austin. I think some customers took rides last week and also service continues today without any rear car or something like that. Separately, we did scale the fleet size in the Bay Area and in Austin. And through that, we learned issues with charging and other issues that we would have seen once we sort of scale the unsupervised fleet. So both are happening in parallel. A variant of the software that's used for the robot taxi service was shipped to customers with V14. And customers saw a huge jump in performance, a lot of happy feedback from customers. So and since then we have improved the software significantly as well. And customers will continue to see with their own software releases that the software is so good that they're like screaming to remove the tire monitoring software because they're bored inside the car too much. Adding to that a little bit with what Ashok said about learning about our charging and service needs. You know, we're using our vast network of charging and service centers that really only Tesla has in this space to jumpstart our infrastructure build out needs to get ahead of robot taxi autonomous vehicle demand. And we excite that because of this network, we are the only company capable of scaling at the rate that is needed for the tsunami of autonomy that is coming. Yeah. Great. Moving on to the next question. After the unveil of the Cybertruck, Elon stated that if it didn't sell well, Tesla would build a more conventional looking pickup. How practical would it be to create this new design on the Cybertruck architecture and could it be conveniently built on the existing production lines? Actually, in its segment, Cybertruck continues to be a leader and is selling more than any electric electric truck out there while our competition continues to pull back. But to the question itself, from a line standpoint, we always designed our lines to be super flexible. We built three and Y on the same line. We built SNX on the same line still, showing that we can do that. The Cybertruck line was designed in the same way and is one of our most fully ready for autonomy platforms. Yeah. But yeah, we will transition the Cybertruck line to just a fully autonomous line. And there's obviously a market there for cargo delivery, like you say, like localized cargo delivery within a city within a few hundred miles, something like that. There's a lot of cargo that needs to move locally within a city and an autonomous Cybertruck could be very useful for that. Great. Moving on to the next question. Regarding Optimus, could you share the current number of units deployed in Tesla factories and actively performing production tasks? What specific roles or operations are they handling, and how has their integration impacted factory efficiency or output? Yeah, we're still very much at the early stages of Optimus. It's still in the R&D phase. So we have had Optimus do some basic tasks in the factory, but as we iterate on new versions of Optimus, we deprecate the old versions. And so I wouldn't say it's not in usage enough factories in a material way. It's more so that the robot can learn. We wouldn't expect to have any kind of significant Optimus production volume until probably the end of this year. Great. And Optimus Gen 3 is an awesome robot that it's an awesome robot that minimizes any differences. Basically, it looks like a human. People could be easily confused that it's a human. And this helps our strategy for the A2 because you can learn from how humans do these tasks. And it's very easy to teach the robot doing the same way as opposed to previous robots. Yeah, I mean, I guess one thing I should say is there's a lot of news of various companies announcing layoffs and whatnot. But at our Tesla factory in Fremont, we actually expect to increase headcount over time and to significantly increase output from our factories. So we don't have any layoff plans. We expect to actually increase headcount. Great. The next question, similar to the other autonomy questions, but slightly different. When is FSD going to be 100% unsupervised? Well, it is 100% unsupervised and FSD is 100% unsupervised. I mean, we obviously have cars operating with no one in them and no safety monitor and no follow car or anything like that in Austin right now. For customers, we're being just very cautious with the rollout. I mean, with each successive version as we prove it out and we make sure that there are no sort of unique issues in particular cities because sometimes you get some very difficult intersection. And it'll be an intersection where a lot of humans have accidents, by the way. There's some pretty nutty intersections where a lot of humans make mistakes and have accidents in various cities. So we want to make sure that FSD can handle those unusual intersections. Like if you take LA, for example, where Wilshire and Santa Monica combined is like there's about, I don't know, 20 traffic lights and people are constantly having accidents there. So you want to make sure that FSD can handle unique things in a particular city. And we're also just being paranoid about safety. But with each successive release of FSD, we will reduce the amount of driver monitoring that's needed proportionate to the safety of the FSD build. Great. As it relates to RoboTaxi, what has surprised you about the rollout so far? We've talked about what's constrained the fleet expansion to date, but it appears there are 200 vehicles based on public tracking. Is that something that we can confirm? I wouldn't say there's anything that really surprised us because we're a large fleet, we had all the metrics. So there was sort of a surprise. It was just continued work to grind down on the long tail of issues. And that's what enabled us to launch the unsupervised service in Austin. Yeah. And I mean, in terms of RoboTaxi vehicles carrying paid customers, I think we're well over 500 at this point between the Bay Area and Austin. Yeah, there's varying amounts of vehicles depending on the load. But yeah, you can have more vehicles doing peak times and then fewer vehicles in the off hours. Yeah. This will probably double every month type of thing. It's on an exponential curve. I mean, one other thing people forget that we've been deliberate on all this in the sense that we have the supporting infrastructure already being in place, whether it's service centers, charging. Yes, we'll have to augment as the fleet grows, depending upon the density of where the demand is and whatnot. But it's not something like we just stumbled upon it and we're starting to, we've been at it for years. Yes, not every city is designed the same way. Same thing. Our infrastructure is also not the same in every city, but you have to give us credit that it's been a journey. And like Lars said, if there's some company which can do it, we've already been at it, so we should be able to deliver much better. Great. The next question is about chase cars, which we already covered. So moving on to the last question, Elon, you've been spending significant personal time on Tesla's chip design. Yeah. What was the forcing function behind this increased involvement? And do you think external chip sales will represent a significant portion of Tesla's valuation by the end of the decade? Well, I tend to spend time on whatever the most critical issue is for the company and completing the AI5 chip design and having it be a great chip is arguably the number one most critical thing to get done, which is why I'm spending more time on that than currently anything else at Tesla. I spend pretty much every Saturday on this and a chunk of every Tuesday. So if I'm spending my Saturdays on something, it's going to be something pretty important. I do think AI5 will be a very good chip, and I feel quite confident about the design at this point. And then AI6, which will follow that, aspirationally, would follow that in under a year, will be yet another big leap beyond AI5. So I feel pretty good about our chip strategy right now. But in terms of selling it outside of Tesla, we first need to make sure we have enough chips for all of our vehicle production and all of our optimist production. And then we will actually use the AI5 chips in our data centers. We already use the AI4 chips in our data centers. So when we do training, it's a combination of the AI4 chips and NVIDIA hardware, primarily that we do training with. But to say by the end of the decade, I mean, that's like things are changing so fast, it's hard to imagine what happens at the end of the decade. I mean, when I look ahead at, let's say, what's the limiting factor for Tesla growth? If you go, say, three or four years out, I think it actually is chip production. Is there enough AI logic and enough memory, enough RAM for our volume? And right now, I see that as being the thing that probably limits our growth in three or four years, which would imply that we're not selling chips outside of Tesla because we need them. And in fact, I think it's going to make sense. And this is definitely going to be a sort of a controversial thing. But I think Tesla needs to build a tariff ab. You know, I mentioned this at the stakeholder meeting. But even when we look at the output of, the best case output of all of our key suppliers, and I'd say even beyond suppliers like strategic partners like Samsung, TSMC, and Micron, and we say like, what's the most you could possibly make? Then it's not enough. So I think in order to remove the constraint, the probable constraint in three or four years, we're going to have to build a Tesla tariff ab, a very big fab that includes logic, memory, and packaging domestically. And that's actually also going to be very important to ensure that we are protected against any geopolitical risks. I think people may be underweighting some of the geopolitical risks that are going to be a major factor in a few years. So now, a lot of people will say like, that's crazy. Fabs are really hard. I'm like, yes, I know fabs are really hard. I don't think they're easy. We do a lot of hard things. We didn't used to have car factories that we didn't used to have battery cell factories, or lithium refineries, or mega pack factories, or these other things. So we figured it out. So I think if we don't do the Tesla tariff app, we're going to be limited by supplier output of chips. And I think maybe memory is an even bigger limited than AI logic. So for example, we have chip supply deals with TSMC in Arizona and Samsung in Texas, but currently there are no advanced memory fabs at scale in the United States. They're literally zero. Hopefully, Micron will have something going in a few years. Because they're all headquartered in Idaho, where they make a lot of potato chips, where they need to make computer chips too. So anyway, we're working with our strategic partners on the chip front memory and logic. But I think we've got to also try our hand at building a large scale fab that integrates logic memory and packaging. And if we don't do that, we're just going to be fundamentally limited by supply chain, especially if there's some in a worst case geopolitical situation, it would be quite a severe situation. So I think we would be quite frankly, it would be crazy not to try the tariff app. So yeah. We'll have a bigger announcement on this in the future. Awesome. With that, we're going to move on to analyst questions. The first analyst is Emmanuel from Wolf Research. Emmanuel, please feel free to unmute yourself. Great. Thank you so much. It's Emmanuel Rosner from Wolf Research. My first question is on the CAPEX. You signal a pretty large increase to over 20 billion dollars for this year. What's hoping to better understand where the investments are going? Any way if to dimension for us, which of the product line or technologies account for the bulk of the increase? And also, do you view this as like one time in nature in 2026? Or I guess how much of this is an ongoing level of high spending for a number of years? And then just finally still on that. With that level of spending, you're going to be burning cash. Should we think about the cash balance or any other way to finance this? Yeah. So Emmanuel, I tried to put this in my opening remarks too, but I'll try and go a little bit deeper. There's about six factories which we are starting production in this year. So there's a lot of cash, CAPEX, which is going into that. Then as we are trying to scale optimus, we need a lot more compute. So we're putting more money towards compute as well. And then for training. And then we're also going to be spending money to expand the capacity at existing factories. On top of it, we're just keep in mind that none of these numbers, which I shared of 20 billion factors in anything to do with the solar fab or the semiconductor chip fab. Those would be, as Elon mentioned, would come later on. And you think your second part of your question was, is this one-off or would we expect more? I think we're getting into this investment phase because we have big aspirations. And when you look at it, some of these aspirations are, I call them as infrastructure play, especially if you have to do a chip fab and we have to do a solar cell manufacturing fab, those are infrastructure plays. And that funding takes a little bit longer. And you would be in an investment cycle for a little bit longer. Initially, the third part of your question was, how are we going to fund it? Initially, obviously, we have over 44 billion of cash and investments on the books. So we'll use our internal resources, but there are ways where we can fund it, especially when we look at the robot taxi fleet because anytime you have a consistent stream of cash flow, you can go and get money from the banks. And we have had conversations with banks about it. And that is something, how we're going to do it. And then on the infrastructure play side, yeah, like I said, we don't have a number yet. But given that it's an infrastructure play, it's a longer tail, we will have to look at a little bit more in terms of how we fund it, whether it's through more debt or other needs. Great. Our next question comes from Andrew from Morgan Stanley. Andrew, please feel free to unmute yourself. Thanks so much for taking the question. I just want to start on the DXAI investment that you guys announced today. You talked about there being some collaboration between the company. So I'm just hoping to get more information or if you're hoping that you could shed more light on what that looks like and maybe how the work XAI is doing can be leveraged at Tesla and vice versa. Yeah. I mean, if you looked at the disclosure, which we also put in there, we do talk about this is literally a furtherance of our master plan four. And even today, if you look at Tesla vehicles, we are using croc in there. And as we look at things, whether we can do it ourselves, yes, there are a lot of things which we can do ourselves. But if there are things which XAI can help accelerate our progress, then why should we not do that? And that is the reason why we've gone ahead with such an investment because this is part of the strategic initiative because as it is, if you remember, I talked about how many things which we are doing ourselves. If there are ways and means we can find efficient ways for others to help us and XAI literally fits into that mold. So that's why we went ahead with it. We just had like a lot of investors ask us to do this. There was like a lot of you know, investor or Tesla shareholders said like, we should invest in XAI. So that's like, we're just doing what shareholders like ask us to do pretty much. But a croc will be very helpful in say maximizing the efficiency of the management of a large autonomous fleet. So I mean, if you've got an autonomous fleet that's, you know, in the future, 10 million vehicles or tens of millions of vehicles, then optimizing the efficient use of that fleet croc will be, I think, way better than any heuristic solution, or sort of manually managed solution. And if you say you're managing, say, a large team of optimist robots to build a factory or build a refiner, you know, and say a rare hypothetical like a hypothetical example, a rare earth or refinery, which we do desperately need in America, then you say like what's going to organize the optimist robots to build that or refinery that would, you know, you kind of need an orchestra conductor. And so then croc would be kind of the orchestra conductor for the optimist robots to build the hypothetically and it might not be hypothetical in the future. I'm just saying it's not currently on our plans. But, you know, we do we do need a lot more or refining capacity in the US. So then what's going to manage they say let's say a thousand optimist robots to do. You're on mute right now. So I'm not sure if you're trying to ask a follow up question. Ready. We're going to move on to the next question, which is coming from Dan Levi at Barclays. Dan, please feel free. Great. Great. Thank you. Elon, you talked about some of the constraints on memory. Given the very tight supply, are there any near term constraints on procuring memory? And if there are, to what extent could you look at modifying the functionality in the vehicle similar to what you did in 21 when we saw shortages on MCUs and maybe how are you thinking about bridging in the next few years? Well, the Tesla AI is very compute efficient and very memory efficient. You know, so I think one of the metrics one should consider for any given AI model is the intelligence per gigabyte. Especially when you're constrained on RAM, having an AI that has very high intelligence density per gigabyte. So you can say like what like for a given number of gigabytes, how much functionality can you get out of it? I actually think Tesla is ahead of the rest of the world in intelligence density of AI by an order of magnitude or more. Like this is going to sound like a pretty bold statement, but I kind of know what the, you know, what the intelligence efficiency of the big models are like Gronk and like the honest, and you know, bunch of the other models. And Tesla's AI is like, in terms of its memory efficiency, more than an order of magnitude better. So that puts us in a pretty good position actually for scaling. And we actually we do think that there's, we do have a solution for logic and memory for, let's say, the next property three years. But if you start going beyond three years, we look at the scaling plans and how many fabs are getting built. And especially if you factor in geopolitical uncertainty, you know, there's always there's always risk that maybe those chips don't arrive that people were expecting to arrive. So that's that's why I think we need to have more fab capacity in the US, just in case, you know, chips don't stop arriving for any reason. But you know, this is this is really existential for Tesla, because if you know, Optimus is completely useless without an AI chip, it's not like, you know, at least the cars we can put steering wheels and pedals in or retrofit them if need be. But Optimus is just a mannequin without, you know, it's like the 10 man or whatever, from the Wizard of Oz, but even worse, these 10 man could walk. Optimus won't even be able to just sit there without an AI chip. So we've got a good solution for a significant scale through, you know, for the next roughly three years. Beyond that, we will be supplier limited. And so we've got to figure out some game plan to not be supplier limited. Great. Our next question is going to come from George. I can't accord George, please feel free to unmute yourself. Hi, everyone. Thank you for taking my question. So you're going to serve the startups, particularly from China entering the humanoid market and wondering what the long term competitive advantages that keep Tesla ahead are and how based on what you've seen will Optimus fundamentally differ from these competitors. Thank you. Well, I do think that the by far the biggest competition for humanoid robots will be for China. China is incredibly good at scaling, manufacturing, actually quite good at AI, as you can see from, you know, the open source, or not the open source, but the sort of, I guess some of them are open, actually. But basically, the models that China is distributing for free are actually quite good and they keep getting better. So China is very good at AI, very good at manufacturing, and will definitely be the toughest competition for Tesla. To the best of our knowledge, we don't see any significant competitors outside of China. But China will definitely be tough competition. There's no two ways about it. So I always think like people sort of outside of China kind of underestimate China. China is an ass kicker next level. So I guess we're going to build, we think Optimus will be much more capable than any robot that we are aware of under development in China. So we think we'll be ahead in terms of the real world intelligence, the electromechanical dexterity, especially the hand design, which is by far the hottest thing in the robot. And in fact, I tell this, there's really three hard things about humanoid robots, building an incredible hand that has the same degrees of freedom and dexterity as a human hand is an incredibly difficult engineering challenge. Then there's the real world AI and scaling production. Those are the three hardest problems by far for humanoid robots. And I think we're tells us it's the only company that actually has all three of those components. Great. And our last question is going to come from Colin at Oppenheimer. Colin, please feel free to unmute yourself. Thanks so much. You talked a lot about the CapEx spend, but this is an incredibly ambitious technology development program that you're talking about. Can you talk a little bit about the R&D spend and how you're thinking about the synergies of the different components, particularly on the hardware side. If you think about batteries into chips and into memory and the efficiency of the system and what sort of advantages you think you'll end up getting out of some of these purpose built devices that you'll end up integrating into multiple end markets. Well, really all we're trying to do is make sure that we can scale to very high volume with autonomous vehicles with humanoid robots and that we address geopolitical risk, which I think, there's so many companies out there that are asleep at the switch with regard to geopolitical risk. Or they just have their head in the sand and hope nothing bad will happen. I'm way more paranoid than that. I always think of Andy Grove's famous statement, only the paranoid survive. And why did he come up with that statement at Intel? Let's think. So I think there's a lot of wisdom in that statement. So we're going to be paranoid and make sure that we can continue to build batteries and robots and AI chips, no matter what happens. And companies that don't do that, a bunch of them will cease to exist. Yeah. I mean, remember, all this comes out of necessity. It's not that we want to do it. It's just we have no choice. Yeah. I mean, we built the most advanced lithium refinery in the world. By the way, it's not just like a lithium refinery in Corpus Christi. It's not just a copy of what others have done. It's an entirely new process that is fundamentally more efficient and more advanced than anything else in the world. The same is true of our cathode refinery here in Austin. And we wish others would build this. Can other people please, the love of God, the name of all that is holy, and others please build this stuff. It's not the first time you got it. Exactly. I mean, this is not the first time we've said something like this. Like, why do we have to build these things? Why can others not also please, can someone else build these things? I mean, this is very hard to build these things. And we build them out of desperation, not for me, not because nobody else is building lithium refineries and cathode refineries. You know, we're pretty much the not just the largest, but also the only lithium refinery and cathode refinery in America. So we're making moves to make sure that no matter what happens, Tesla will prosper. Great. Unfortunately, that's all the time we have for Q&A today. We really appreciate everyone's questions. And we look forward to talking to you next quarter. Thank you very much and goodbye. All right, cool.",
+  "meta": {
+    "model": "small",
+    "device": "cpu",
+    "compute_type": "int8",
+    "elapsed_sec": 558.52
+  }
+}

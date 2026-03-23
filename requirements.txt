@@ -1,0 +1,10 @@
+# Core server dependencies
+fastapi
+uvicorn
+requests
+fastmcp
+faster-whisper
+
+# Note:
+# - ffmpeg is required by server.py but must be installed as a system dependency.
+# - Ollama is optional and is also installed separately from pip.
